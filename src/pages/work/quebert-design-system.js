@@ -3,9 +3,9 @@ import { Link } from 'gatsby'
 import Helmet from 'react-helmet'
 
 const metrics = [
-  { value: '3', label: 'adopting applications' },
+  { value: '3', label: 'product codebases' },
   { value: '1', label: 'published npm package' },
-  { value: '0.1.0', label: 'published release' },
+  { value: '2', label: 'theme modes' },
   { value: 'Tokens only', label: 'intentional package scope' },
 ]
 
@@ -18,7 +18,7 @@ const tokenSwatches = [
   { label: 'Highlight', token: '--qds-color-highlight' },
 ]
 
-const adopters = [
+const integrations = [
   {
     name: 'quintonjason.com',
     alias: 'Existing --qj-* theme variables',
@@ -47,7 +47,7 @@ const QuebertDesignSystemCaseStudy = () => (
         {
           name: 'description',
           content:
-            'An independent design system case study about publishing a token-only CSS package and adopting shared design tokens across three products.',
+            'An independent design system case study about publishing a token-only CSS package and validating integrations across three product codebases.',
         },
       ]}
     />
@@ -59,11 +59,11 @@ const QuebertDesignSystemCaseStudy = () => (
         </p>
         <h1>One shared token foundation. Three distinct products.</h1>
         <p>
-          I created Quebert to share the visual foundations of my portfolio,
-          learning platform, and Transcript Grading app without forcing them to
-          use the same components or layouts. The result is a versioned, token-only
-          CSS package that each product can adopt through its existing theme
-          variables.
+          Quebert is an independently built, versioned CSS design-token package
+          that provides one source for color, typography, spacing, radius, and
+          elevation across three products. Each product maps the tokens to its
+          existing theme variables while keeping its own components, layouts,
+          and framework.
         </p>
       </div>
     </section>
@@ -88,7 +88,7 @@ const QuebertDesignSystemCaseStudy = () => (
             <dl>
               <div>
                 <dt>Role</dt>
-                <dd>Independent design system project</dd>
+                <dd>Design system strategy, architecture, and implementation</dd>
               </div>
               <div>
                 <dt>Package</dt>
@@ -97,13 +97,13 @@ const QuebertDesignSystemCaseStudy = () => (
               <div>
                 <dt>Scope</dt>
                 <dd>
-                  Semantic CSS tokens for color, type, spacing, radius, and
+                  Semantic CSS tokens for color, typography, spacing, radius, and
                   elevation
                 </dd>
               </div>
               <div>
                 <dt>Approach</dt>
-                <dd>Shared tokens; product-specific components and layouts</dd>
+                <dd>Shared tokens; product-owned components and layouts</dd>
               </div>
             </dl>
           </aside>
@@ -112,17 +112,18 @@ const QuebertDesignSystemCaseStudy = () => (
             <p className="section-heading__eyebrow">The Design Challenge</p>
             <h2>Share the foundation without flattening each product's identity.</h2>
             <p>
-              I wanted to demonstrate design system work through products I
-              could build and maintain myself. The challenge was to make their
-              foundational styles consistent while letting each app keep its
-              own visual language, framework, and component contracts.
+              Across my portfolio, learning platform, and Transcript Grading
+              app, foundational styles were defined in separate codebases. I
+              wanted to establish a shared source for those decisions without
+              coupling each product's components, layouts, or framework.
             </p>
             <div className="evidence-callout">
               <strong>Key decision</strong>
               <p>
-                Publish design tokens as a small CSS package. Do not ship
-                resets, components, or layout rules until multiple products
-                have a proven need for the same implementation.
+                Keep v0.1 token-only: publish one CSS entry point for shared
+                semantic values, map them into each product's existing theme
+                contract, and defer shared components and layout rules until
+                repeated needs justify them.
               </p>
             </div>
           </section>
@@ -134,10 +135,10 @@ const QuebertDesignSystemCaseStudy = () => (
             <h2>A small package with a clear adoption path.</h2>
             <p>
               Quebert exports one stylesheet with semantic <code>--qds-*</code>
-              tokens. Each app imports it once, then maps the shared values to
-              its own variable names. That adapter layer keeps existing UI
-              implementations intact while giving all three products the same
-              source for their design foundations.
+              tokens. Each product codebase imports it, then maps the shared
+              values to its existing theme variables. That adapter layer keeps
+              components and layouts product-owned while giving all three
+              codebases one source for their design foundations.
             </p>
             <ol className="artifact-flow artifact-flow--three">
               <li className="artifact-step">
@@ -152,7 +153,7 @@ const QuebertDesignSystemCaseStudy = () => (
               </li>
               <li className="artifact-step">
                 <span>Product</span>
-                <h3>Existing UI stays local</h3>
+                <h3>Product-owned UI</h3>
                 <p>Components and layouts remain specific to each application.</p>
               </li>
             </ol>
@@ -197,17 +198,17 @@ const QuebertDesignSystemCaseStudy = () => (
           </section>
 
           <section>
-            <p className="section-heading__eyebrow">Adoption</p>
-            <h2>Three consumers, three existing theme contracts.</h2>
+            <p className="section-heading__eyebrow">Integration</p>
+            <h2>Three product codebases, three existing theme contracts.</h2>
             <p>
-              The shared package is deliberately framework-agnostic. Its
-              consumers keep their own component systems and translate only
-              the foundational values they need.
+              Quebert is framework-agnostic. Each codebase maps its tokens to
+              an existing theme contract, keeping component systems and layouts
+              product-specific.
             </p>
             <div className="artifact-flow artifact-flow--three">
-              {adopters.map(item => (
+              {integrations.map(item => (
                 <article className="artifact-step" key={item.name}>
-                  <span>Consumer</span>
+                  <span>Codebase integration</span>
                   <h3>{item.name}</h3>
                   <p>
                     <code>{item.alias}</code>
@@ -222,13 +223,13 @@ const QuebertDesignSystemCaseStudy = () => (
 
           <section>
             <p className="section-heading__eyebrow">Validation</p>
-            <h2>Verified the package in each real consumer.</h2>
+            <h2>Validated in three consumer codebases.</h2>
             <ul className="outcome-list outcome-list--evidence">
-              <li>Portfolio production build passed.</li>
-              <li>Learn quality checks passed.</li>
+              <li>Portfolio production build passed with the token integration.</li>
+              <li>Learn quality checks passed after integration.</li>
               <li>
-                Transcript's 236 tests and production build passed after
-                adopting the shared tokens.
+                Transcript Grading's 236 tests and production build passed
+                after integration.
               </li>
               <li>
                 Light and dark themes were checked while preserving each
@@ -241,11 +242,13 @@ const QuebertDesignSystemCaseStudy = () => (
             <p className="section-heading__eyebrow">Outcome</p>
             <h2>A focused system that is useful now and extensible later.</h2>
             <p>
-              Quebert gives three separate products one maintainable source for
-              foundational styles, distributed through a public npm package.
-              Keeping the scope to tokens makes adoption low-friction and
-              leaves room to add shared component styles only when repeated
-              product needs justify them.
+              Quebert provides one published, versioned source for foundational
+              design decisions across three product codebases. Each integration
+              preserves its own framework, component system, and layout; using
+              the package means importing the token stylesheet and mapping
+              existing theme variables, not rewriting the UI. The token-only
+              boundary leaves shared components for when repeated needs justify
+              them.
             </p>
           </section>
 

@@ -48,8 +48,8 @@
   },
   {
     "title": "Quebert Design System",
-    "summary": "An independent, token-only CSS package shared across quintonjason.com, Learn.QuintonJason.com, and Transcript Grading. Published as an npm package, Quebert provides semantic design tokens while each product keeps its own components, layouts, and theme-variable contract.",
-    "role": "Independent design system project",
+    "summary": "An independent, token-only CSS package integrated and validated in the codebases for quintonjason.com, Learn.QuintonJason.com, and Transcript Grading. Quebert publishes semantic design tokens while each product keeps its own components, layouts, and theme-variable contract.",
+    "role": "Design system strategy, architecture, and implementation",
     "status": "Published design-token foundation",
     "links": [
       {
@@ -71,7 +71,7 @@
       "CSS",
       "npm",
       "Theming",
-      "Multi-Product Adoption"
+      "Cross-Product Integration"
     ]
   },
   {

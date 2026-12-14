@@ -38,7 +38,7 @@ const featuredWork = [
     id: 'quebert-design-system',
     title: 'Quebert Design System',
     description:
-      'An independently built, token-only CSS package that gives quintonjason.com, Learn.QuintonJason.com, and Transcript Grading a shared design foundation while preserving each product’s own components and visual identity.',
+      'An independently built, token-only CSS design system integrated across the codebases for quintonjason.com, Learn.QuintonJason.com, and Transcript Grading—sharing foundational tokens while preserving each product’s components and visual identity.',
     meta: 'Independent Design System',
     url: '/work/quebert-design-system/',
     tags: [
