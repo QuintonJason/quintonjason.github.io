@@ -2452,6 +2452,37 @@
   padding: 0;
 }
 
+.quebert-screenshot-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  margin-top: 1.5rem;
+}
+
+.quebert-screenshot__link {
+  align-items: flex-start;
+  background: var(--qj-color-surface);
+  display: flex;
+  justify-content: center;
+  padding: .75rem;
+}
+
+.quebert-screenshot__link img {
+  height: auto;
+  max-height: 32rem;
+  max-width: 100%;
+  object-fit: contain;
+  width: auto;
+}
+
+.quebert-screenshot__link img.quebert-screenshot__image--portrait {
+  height: 42rem;
+  max-height: 42rem;
+  object-fit: cover;
+  object-position: top;
+  width: 100%;
+}
+
 .quebert-token-card {
   background: var(--qj-color-surface-raised);
   border: 1px solid var(--qj-border);

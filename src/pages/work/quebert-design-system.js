@@ -39,6 +39,28 @@ const integrations = [
   },
 ]
 
+const integrationScreenshots = [
+  {
+    name: 'Portfolio',
+    src: '/images/work/quebert-case-study/quintonjason-quebert-card.png',
+    alt: 'Quebert Design System featured-work card in the portfolio dark theme.',
+    caption: 'The portfolio maps Quebert tokens into its existing theme.',
+  },
+  {
+    name: 'Learn',
+    src: '/images/work/quebert-case-study/learn-course-hero.png',
+    alt: 'Learn Web Design course title, introduction, and green course navigation buttons.',
+    imageClassName: 'quebert-screenshot__image--portrait',
+    caption: 'The course site keeps its own layout and theme contract.',
+  },
+  {
+    name: 'Transcript Grading',
+    src: '/images/work/quebert-case-study/transcript-demo-dimensions.png',
+    alt: 'Demo rubric dimensions displayed as green score sliders in Transcript Grading.',
+    caption: "Demo rubric scores shown with the app's existing HSL theme contract.",
+  },
+]
+
 const QuebertDesignSystemCaseStudy = () => (
   <main className="case-study-page">
     <Helmet
@@ -217,6 +239,29 @@ const QuebertDesignSystemCaseStudy = () => (
                     {item.link}
                   </a>
                 </article>
+              ))}
+            </div>
+            <div className="quebert-screenshot-grid">
+              {integrationScreenshots.map(item => (
+                <figure className="evidence-figure quebert-screenshot" key={item.name}>
+                  <a
+                    className="quebert-screenshot__link"
+                    href={item.src}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open full-size ${item.name} screenshot`}
+                  >
+                    <img
+                      className={item.imageClassName}
+                      src={item.src}
+                      alt={item.alt}
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption>
+                    <strong>{item.name}.</strong> {item.caption}
+                  </figcaption>
+                </figure>
               ))}
             </div>
           </section>
