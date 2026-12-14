@@ -1900,6 +1900,7 @@ footer {
 .case-study-layout {
   display: grid;
   gap: clamp(3rem, 7vw, 5.5rem);
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .case-study-overview {
@@ -1937,6 +1938,7 @@ footer {
 .case-study-content {
   display: grid;
   gap: clamp(3rem, 7vw, 5.5rem);
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .case-study-content section {
@@ -3166,6 +3168,63 @@ footer {
   text-transform: uppercase;
 }
 
+.quebert-token-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.quebert-token-card {
+  background: var(--qj-color-surface-raised);
+  border: 1px solid var(--qj-border);
+  border-radius: 6px;
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.85rem;
+}
+
+.quebert-token-card__swatch {
+  border: 1px solid var(--qj-border);
+  border-radius: 4px;
+  display: block;
+  height: 2.75rem;
+}
+
+.quebert-token-card strong {
+  color: var(--qj-color-heading);
+}
+
+.quebert-token-card code {
+  color: var(--qj-color-muted);
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.quebert-code {
+  background: var(--qds-color-code-surface);
+  border: 1px solid var(--qj-border);
+  border-radius: 6px;
+  color: var(--qds-color-code-text);
+  font-family: var(--qds-font-mono);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin: 1.5rem 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+.quebert-code code {
+  color: inherit;
+  display: block;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
 .btn {
   background: var(--qj-color-brand);
   border: 0;
@@ -3191,6 +3250,9 @@ footer {
   }
   .work-grid--featured {
     grid-template-columns: 1fr;
+  }
+  .quebert-token-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .proof-grid,
   .experiment-grid,

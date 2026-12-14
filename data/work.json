@@ -47,6 +47,34 @@
     ]
   },
   {
+    "title": "Quebert Design System",
+    "summary": "An independent, token-only CSS package shared across quintonjason.com, Learn.QuintonJason.com, and Transcript Grading. Published as an npm package, Quebert provides semantic design tokens while each product keeps its own components, layouts, and theme-variable contract.",
+    "role": "Independent design system project",
+    "status": "Published design-token foundation",
+    "links": [
+      {
+        "label": "Read Quebert case study",
+        "url": "/work/quebert-design-system/"
+      },
+      {
+        "label": "View GitHub repository",
+        "url": "https://github.com/QuintonJason/quebert-design-system"
+      },
+      {
+        "label": "View npm package",
+        "url": "https://www.npmjs.com/package/quebert-design-system"
+      }
+    ],
+    "topics": [
+      "Design Systems",
+      "Design Tokens",
+      "CSS",
+      "npm",
+      "Theming",
+      "Multi-Product Adoption"
+    ]
+  },
+  {
     "title": "Learn.QuintonJason.com",
     "summary": "An online learning platform built from my web design curriculum to help students learn HTML, CSS, JavaScript, accessibility, responsive design, UX foundations, and modern frontend workflows. The project demonstrates educational UX, frontend architecture, technical communication, curriculum design, information architecture, and the ability to make complex technical concepts teachable.",
     "role": "Instructor / Frontend Architect",

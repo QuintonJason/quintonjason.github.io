@@ -35,6 +35,22 @@ const featuredWork = [
     ],
   },
   {
+    id: 'quebert-design-system',
+    title: 'Quebert Design System',
+    description:
+      'An independently built, token-only CSS package that gives quintonjason.com, Learn.QuintonJason.com, and Transcript Grading a shared design foundation while preserving each product’s own components and visual identity.',
+    meta: 'Independent Design System',
+    url: '/work/quebert-design-system/',
+    tags: [
+      'Design Systems',
+      'Design Tokens',
+      'CSS',
+      'npm',
+      'Theming',
+      'Product Adoption',
+    ],
+  },
+  {
     id: 'learn-quintonjason',
     title: 'Learn.QuintonJason.com',
     description:
@@ -162,6 +178,12 @@ const Index = () => (
           >
             View Pine Design System
           </ActionLink>
+          <Link
+            to="/work/quebert-design-system/"
+            className="button button--secondary"
+          >
+            View Quebert Case Study
+          </Link>
           <ActionLink to="#pine-mcp" className="button button--secondary">
             View Pine MCP
           </ActionLink>
@@ -212,9 +234,11 @@ const Index = () => (
                 <ActionLink to={item.url}>
                   {item.title === 'Pine MCP'
                     ? 'Read about Pine MCP'
-                    : item.title === 'Learn.QuintonJason.com'
-                      ? 'View learning platform'
-                      : 'View Pine case study'}
+                    : item.title === 'Quebert Design System'
+                      ? 'Read Quebert case study'
+                      : item.title === 'Learn.QuintonJason.com'
+                        ? 'View learning platform'
+                        : 'View Pine case study'}
                 </ActionLink>
               </div>
             </article>

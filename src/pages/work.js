@@ -28,6 +28,7 @@ const isExternal = url => /^https?:\/\//.test(url)
 const featuredProjectTitles = [
   'Pine Design System',
   'Pine MCP',
+  'Quebert Design System',
   'Learn.QuintonJason.com',
   'Dark Mode for Kajabi Admin',
 ]
@@ -44,6 +45,11 @@ const projectVisuals = {
     type: 'diagram',
     eyebrow: 'AI workflow gate',
     steps: ['Detect', 'Context', 'Generate', 'Validate'],
+  },
+  'Quebert Design System': {
+    type: 'diagram',
+    eyebrow: 'Shared token foundation',
+    steps: ['Token package', 'Theme aliases', '3 applications'],
   },
   'Learn.QuintonJason.com': {
     type: 'image',
@@ -107,9 +113,11 @@ const WorkEntry = ({ item, featured = false }) => (
         ? 'pine-mcp'
         : item.title === 'Pine Design System'
           ? 'pine-design-system'
-          : item.title === 'Learn.QuintonJason.com'
-            ? 'learn-quintonjason'
-            : undefined
+          : item.title === 'Quebert Design System'
+            ? 'quebert-design-system'
+            : item.title === 'Learn.QuintonJason.com'
+              ? 'learn-quintonjason'
+              : undefined
     }
   >
     <div className="work-entry__meta">
