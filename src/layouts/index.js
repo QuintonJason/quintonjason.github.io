@@ -23,7 +23,7 @@ const LIGHT_THEME = 'light'
 const DARK_THEME = 'dark'
 const SITE_URL = 'https://quintonjason.com/'
 const SITE_DESCRIPTION =
-  'Design systems engineer with 10+ years building frontend interfaces and component libraries.'
+  'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.'
 const SOCIAL_IMAGE_URL = new URL(socialImage, SITE_URL).href
 const PERSON_SCHEMA = {
   '@context': 'https://schema.org',
@@ -159,7 +159,7 @@ class TemplateWrapper extends Component {
       <div className={`hey layout-shell theme-${this.state.theme}`}>
         <Helmet
           htmlAttributes={{ lang: 'en' }}
-          title="Quinton Jason"
+          title="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
           script={[
             {
               type: 'application/ld+json',
@@ -172,7 +172,7 @@ class TemplateWrapper extends Component {
           <meta property="og:type" content="website" />
           <meta
             property="og:title"
-            content="Quinton Jason | Design Systems Engineer | Design Engineer"
+            content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
           />
           <meta property="og:site_name" content="Quinton Jason" />
           <meta property="og:url" content={SITE_URL} />
@@ -182,7 +182,7 @@ class TemplateWrapper extends Component {
           <meta name="twitter:card" content="summary_large_image" />
           <meta
             name="twitter:title"
-            content="Quinton Jason | Design Systems Engineer | Design Engineer"
+            content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
           />
           <meta name="twitter:description" content={SITE_DESCRIPTION} />
           <meta name="twitter:image" content={SOCIAL_IMAGE_URL} />

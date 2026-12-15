@@ -3,24 +3,25 @@ import { Link } from 'gatsby'
 import Helmet from 'react-helmet'
 
 const SUMMARY_FIRST_SENTENCE =
-  'Design systems engineer with 10+ years building frontend interfaces and component libraries.'
+  'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.'
 const SUMMARY =
-  'Design systems engineer with 10+ years building frontend interfaces and component libraries. At Kajabi, built and maintain Pine, a Web Component design system in Stencil, TypeScript and CSS with React bindings, used by 40+ engineers across 12 product areas, and ship React and Rails creator workflows on top of it. Focus: accessible components (WCAG, WAI-ARIA), semantic design tokens, Figma-to-code workflows and tooling that keeps AI coding agents on the design system.'
+  'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries. At Kajabi, a creator-commerce SaaS platform, built and maintain Pine, a Web Component design system with React bindings, used by 40+ engineers across 12 product areas, and ship React and Rails creator workflows on top of it. Focus: accessible components (WCAG, WAI-ARIA), semantic design tokens, Figma-to-code workflows and tooling that keeps AI coding agents on the design system.'
 
 const skills = [
   {
     category: 'Frontend',
     items:
-      'React, TypeScript, JavaScript, HTML, CSS, CSS custom properties, React Query, Hotwire/Turbo, REST APIs, Ruby on Rails integration, Astro',
+      'React, TypeScript, JavaScript, HTML, CSS (custom properties, :has()), Next.js, Node.js, Tailwind, Radix UI, React Query, Hotwire/Turbo, REST APIs, Ruby on Rails integration, Astro',
   },
   {
     category: 'Design systems',
     items:
-      'Web Components, Stencil, Storybook, semantic design tokens, theming and dark mode, component API design',
+      'Web Components, Stencil, Storybook, semantic design tokens, theming and dark mode, component API design (slots, composition), semantic versioning and deprecations, Stylelint, code review',
   },
   {
     category: 'Accessibility',
-    items: 'WCAG, WAI-ARIA, keyboard and focus management, axe accessibility testing',
+    items:
+      'WCAG, WAI-ARIA, keyboard and focus management, axe accessibility testing, VoiceOver screen-reader testing',
   },
   {
     category: 'Design-to-code',
@@ -29,7 +30,7 @@ const skills = [
   {
     category: 'AI tooling',
     items:
-      'Model Context Protocol (MCP) servers, Claude Code, AI agent guardrails, benchmark testing',
+      'Model Context Protocol (MCP) servers, Claude Code (daily), AI agent guardrails, benchmark testing',
   },
 ]
 
@@ -41,14 +42,17 @@ const experience = [
     startDate: '2022-07',
     end: 'Present',
     bullets: [
-      'Built and maintain Pine, a Web Component design system in Stencil, TypeScript and CSS with React bindings for consuming apps, used by 40+ engineers across 12 product areas.',
-      "Built Pine's accessible combobox, multiselect, modal, drawer and datepicker components with semantic HTML, WAI-ARIA roles, keyboard behavior and focus management; 126 production files render them directly, about 260 counting shared wrappers, across 12 product areas.",
-      'Built the semantic token foundation for Kajabi Admin dark mode with CSS custom properties, delivering 35+ surface fixes for consistent theming.',
-      'Introduced automated axe accessibility testing across 252 Storybook stories, surfacing 71 existing WCAG issues for tracked remediation.',
-      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives AI coding agents data for 54 components and validates their UI against 29 rules; its 47-case benchmark test suite holds 100% detection with zero false positives in CI on every PR.",
-      'Instrumented Pine MCP, which checks every UI-editing AI agent session in the Kajabi product codebase: about 1,000 automatic validations a week, and agents now fix failed code 76% of the time, up from 53%.',
+      'Built and maintain Pine, an open-source (MIT) Web Component design system in Stencil, TypeScript and CSS with React bindings, used by 40+ engineers across 12 product areas; designed its component APIs around slots and composition, maintain its color, typography and spacing tokens, and ship semantic-versioned releases (now v5) with deprecation paths for breaking changes.',
+      "Built Pine's accessible combobox, multiselect, modal, drawer and datepicker components with semantic HTML, WAI-ARIA roles, keyboard behavior, focus management, and opening and closing transition animations for modal and non-modal dialogs; 126 production files render them directly, about 260 counting shared wrappers.",
+      "Designed the combobox's async search API: a built-in mode that fetches results, manages loading and handles failed or out-of-order requests, plus a documented mode for teams that load their own options.",
+      'Designed and built Kajabi Admin dark mode solo, from token system design to implementation: the theme, the color for every value and the semantic token names, synced across Figma Variables, Tokens Studio and code; shipped with CSS custom properties and 35+ surface fixes and rolled out to 100% of Kajabi Admin as an opt-in theme.',
+      "Wrote Pine's architecture decision record for dark mode via semantic tokens and a custom Stylelint plugin that flags non-semantic token use in Pine's stylesheets.",
+      'Enforce Pine adoption through code review and Claude skill files in CI that flag UI built outside the design system; chose to log violations as backlog items instead of blocking merges, so product teams keep shipping.',
+      'Added automated tests to Pine: axe accessibility checks run on all 252 Storybook stories, surfacing 71 existing WCAG issues for tracked remediation, backed by manual VoiceOver screen-reader testing.',
+      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives AI coding agents data for 54 components and validates their UI against 29 rules; as a daily Claude Code user, also wrote the agent context files and rules for AI review and polish tasks. Its 47-case benchmark test suite holds 100% detection with zero false positives in CI on every PR.",
+      'Instrumented Pine MCP, which checks every UI-editing Claude Code agent session in the Kajabi product codebase: about 1,000 automatic validations a week, and agents now fix failed code 76% of the time, up from 53%.',
       'Built the simple automation wizard end to end in React and Rails APIs; creators made about 20,000 automations in its first month after rollout, about 5,000 a week, with 99% of creates succeeding. Also shipped the email-series wizard.',
-      'Built the Expert Agents analytics service and dashboard, which creators load about 2,500 times a month; top committer to the Expert Agents member chat app (citations, floating button, theming).',
+      "Built the analytics service and dashboard for Expert Agents, Kajabi's AI agents for creators, which creators load about 2,500 times a month; top committer to its AI-native member chat app (citations, floating button, theming) and built its resource file uploader ahead of launch.",
       'Contributed the most commits (71) to the Clubs engine (657 files), including upload and video resources; shipped behind a feature flag ahead of launch.',
       "Automated Code Connect validation and publishing, so Pine's 23 Figma mappings (about 60% of mappable components) reach Dev Mode on every merge; built the coverage tracker for the rest.",
     ],
@@ -75,7 +79,7 @@ const experience = [
     end: 'Jul 2022',
     endDate: '2022-07',
     bullets: [
-      "Built or brought about 23 components into the Sage design system's Rails and React component framework, including new feature toggle and hero components; Sage's second-largest contributor with 948 commits.",
+      "Built or brought about 23 components into the Sage design system's Rails and React component framework: new components such as feature toggle and hero, and 8 existing components migrated into its new structure; Sage's second-largest contributor with 948 commits.",
       'Documented shared implementation practices with Product Design and engineering teams.',
     ],
   },
@@ -126,7 +130,7 @@ const projects = [
   {
     name: 'Transcript Grading',
     description:
-      "TypeScript app built for an LSU frontend course to grade students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports.",
+      "Next.js 14 and TypeScript app on Node.js, built with Radix UI primitives, Tailwind and SQLite (Drizzle ORM), for an LSU frontend course; grades students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports.",
     url: 'https://github.com/QuintonJason/transcript-grading',
   },
   {
@@ -139,6 +143,13 @@ const projects = [
       label: 'Quebert',
       internal: true,
     },
+  },
+  {
+    name: 'Writing',
+    description:
+      '"I Flipped a Switch and Everybody Loved It," on designing and shipping Kajabi Admin dark mode, Design Systems Collective.',
+    url: 'https://medium.com/design-systems-collective/i-flipped-a-switch-and-everybody-loved-it-f2c14eda21f6',
+    openInNewTab: true,
   },
 ]
 
@@ -236,17 +247,17 @@ const ResumeEntry = ({ entry }) => (
 
 const Resume = () => (
   <main className="container resume-page">
-    <Helmet title="Resume | Quinton Jason">
+    <Helmet title="Quinton Jason | Senior Design Systems Engineer | Design Engineer">
       <meta name="description" content={SUMMARY_FIRST_SENTENCE} />
       <meta
         property="og:title"
-        content="Quinton Jason | Design Systems Engineer | Design Engineer"
+        content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
       />
       <meta property="og:url" content="https://quintonjason.com/resume/" />
       <meta property="og:description" content={SUMMARY_FIRST_SENTENCE} />
       <meta
         name="twitter:title"
-        content="Quinton Jason | Design Systems Engineer | Design Engineer"
+        content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
       />
       <link rel="canonical" href="https://quintonjason.com/resume/" />
     </Helmet>
@@ -254,7 +265,7 @@ const Resume = () => (
     <div className="archive-intro">
       <h1>Quinton Jason</h1>
       <p className="resume-page__headline">
-        Design Systems Engineer | Design Engineer
+        Senior Design Systems Engineer | Design Engineer
       </p>
       <p className="resume-page__contact">
         <span>Baton Rouge, LA</span>
@@ -309,7 +320,14 @@ const Resume = () => (
       <ul>
         {projects.map(project => (
           <li key={project.name}>
-            {project.name}: {project.description} <a href={project.url}>{project.url}</a>
+            {project.name}: {project.description}{' '}
+            <a
+              href={project.url}
+              target={project.openInNewTab ? '_blank' : undefined}
+              rel={project.openInNewTab ? 'noopener' : undefined}
+            >
+              {project.url}
+            </a>
             {project.caseStudy && (
               <CaseStudyLink
                 href={project.caseStudy.href}

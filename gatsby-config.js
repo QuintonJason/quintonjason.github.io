@@ -2,7 +2,7 @@ module.exports = {
   siteMetadata: {
     title: `Quinton Jason`,
     siteUrl: `https://quintonjason.com`,
-    description: `Design systems engineer with 10+ years building frontend interfaces and component libraries.`
+    description: `Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.`
   },
   plugins: [
     `gatsby-plugin-sharp`,

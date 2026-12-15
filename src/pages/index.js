@@ -149,12 +149,12 @@ const ActionLink = ({ to, children, className }) =>
 const Index = () => (
   <main className="home">
     <Helmet
-      title="Quinton Jason | Design Systems Engineer | Design Engineer"
+      title="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
       meta={[
         {
           name: 'description',
           content:
-            'Design systems engineer with 10+ years building frontend interfaces and component libraries.',
+            'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.',
         },
       ]}
     />
@@ -162,7 +162,7 @@ const Index = () => (
       <div className="container home-hero__inner">
         <p className="home-hero__eyebrow">Quinton Jason</p>
         <h1 className="home-hero__title">
-          Design Systems Engineer | Design Engineer
+          Senior Design Systems Engineer | Design Engineer
         </h1>
         <p className="home-hero__bio">
           I build systems that help product teams ship consistent, accessible
