@@ -3,7 +3,7 @@ import { Link } from 'gatsby'
 import Helmet from 'react-helmet'
 
 const projectDetails = [
-  { label: 'Role', value: 'Senior Design Engineer' },
+  { label: 'Role', value: 'Senior UX Developer (Design Systems)' },
   {
     label: 'Focus',
     value: 'MCP, design systems, accessibility, developer experience',

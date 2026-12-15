@@ -9,6 +9,7 @@ import Header from '../components/Header'
 import favicon16 from '../images/favicon-16x16.png'
 import favicon32 from '../images/favicon-32x32.png'
 import faviconApple from '../images/apple-touch-icon.png'
+import socialImage from '../images/Quinton-Jason.jpg'
 
 import GithubIcon from '../images/Github'
 import LinkedInIcon from '../images/LinkedIn'
@@ -22,8 +23,19 @@ const LIGHT_THEME = 'light'
 const DARK_THEME = 'dark'
 const SITE_URL = 'https://quintonjason.com/'
 const SITE_DESCRIPTION =
-  'Senior Design Engineer focused on design systems, frontend architecture, accessibility, design tokens, teaching, and AI-native product workflows.'
-const SOCIAL_IMAGE_URL = `${SITE_URL}apple-touch-icon.png`
+  'Design systems engineer with 10+ years building frontend interfaces and component libraries.'
+const SOCIAL_IMAGE_URL = new URL(socialImage, SITE_URL).href
+const PERSON_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Quinton Jason',
+  url: SITE_URL,
+  jobTitle: 'Senior UX Developer (Design Systems)',
+  sameAs: [
+    'https://www.linkedin.com/in/quintonjason/',
+    'https://github.com/QuintonJason/',
+  ],
+}
 
 const getStoredTheme = () => {
   try {
@@ -48,11 +60,12 @@ const Footer = () => (
         <div>
           <strong>Quinton Jason</strong>
           <p>
-            Senior design engineering, design systems, writing, and teaching.
+            Design systems, frontend interfaces, and teaching.
           </p>
         </div>
         <nav className="footer-nav" aria-label="Footer">
           <Link to="/work/">Work</Link>
+          <Link to="/resume/">Resume</Link>
           <Link to="/writing/">Writing</Link>
           <Link to="/about/">About</Link>
           <Link to="/contact/">Contact</Link>
@@ -145,28 +158,38 @@ class TemplateWrapper extends Component {
     return (
       <div className={`hey layout-shell theme-${this.state.theme}`}>
         <Helmet
+          htmlAttributes={{ lang: 'en' }}
           title="Quinton Jason"
-          meta={[
-            { name: 'description', content: SITE_DESCRIPTION },
-            { property: 'og:locale', content: 'en-US' },
-            { property: 'og:type', content: 'website' },
+          script={[
             {
-              property: 'og:title',
-              content: 'Quinton Jason | Senior Design Engineer',
+              type: 'application/ld+json',
+              innerHTML: JSON.stringify(PERSON_SCHEMA),
             },
-            { property: 'og:site_name', content: 'Quinton Jason' },
-            { property: 'og:url', content: SITE_URL },
-            { property: 'og:description', content: SITE_DESCRIPTION },
-            { property: 'og:image', content: SOCIAL_IMAGE_URL },
-            { name: 'twitter:card', content: 'summary_large_image' },
-            {
-              name: 'twitter:title',
-              content: 'Quinton Jason | Senior Design Engineer',
-            },
-            { name: 'twitter:description', content: SITE_DESCRIPTION },
-            { name: 'twitter:image', content: SOCIAL_IMAGE_URL },
           ]}
         >
+          <meta name="description" content={SITE_DESCRIPTION} />
+          <meta property="og:locale" content="en-US" />
+          <meta property="og:type" content="website" />
+          <meta
+            property="og:title"
+            content="Quinton Jason | Design Systems Engineer | Design Engineer"
+          />
+          <meta property="og:site_name" content="Quinton Jason" />
+          <meta property="og:url" content={SITE_URL} />
+          <meta property="og:description" content={SITE_DESCRIPTION} />
+          <meta property="og:image" content={SOCIAL_IMAGE_URL} />
+          <meta property="og:image:alt" content="Portrait of Quinton Jason" />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta
+            name="twitter:title"
+            content="Quinton Jason | Design Systems Engineer | Design Engineer"
+          />
+          <meta name="twitter:description" content={SITE_DESCRIPTION} />
+          <meta name="twitter:image" content={SOCIAL_IMAGE_URL} />
+          <meta
+            name="twitter:image:alt"
+            content="Portrait of Quinton Jason"
+          />
           <link rel="canonical" href={SITE_URL} />
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link

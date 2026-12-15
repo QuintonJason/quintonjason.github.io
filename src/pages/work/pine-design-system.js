@@ -404,11 +404,11 @@ const PineDesignSystemCaseStudy = () => (
           AI-assisted workflows.
         </h1>
         <p>
-          Pine is Kajabi's multi-platform design system supporting 40+ engineers
-          across 6 product teams. My work focused on the systems that help teams
-          adopt Pine: web components, design tokens, accessibility standards,
-          migration guidance, documentation, governance, developer workflows,
-          and Pine MCP.
+          Pine is Kajabi's multi-platform design system used by 40+ engineers
+          across 12 product areas. I built and maintain Pine, focusing on the
+          systems that help teams adopt it: web components, design tokens,
+          accessibility standards, migration guidance, documentation,
+          governance, developer workflows, and Pine MCP.
         </p>
       </div>
     </section>
@@ -433,7 +433,7 @@ const PineDesignSystemCaseStudy = () => (
             <dl>
               <div>
                 <dt>Role</dt>
-                <dd>Senior Design Engineer</dd>
+                <dd>Senior UX Developer (Design Systems)</dd>
               </div>
               <div>
                 <dt>System</dt>
@@ -441,7 +441,7 @@ const PineDesignSystemCaseStudy = () => (
               </div>
               <div>
                 <dt>Scale</dt>
-                <dd>40+ engineers, 6 product teams, 40 components</dd>
+                <dd>40+ engineers across 12 product areas</dd>
               </div>
               <div>
                 <dt>Focus</dt>

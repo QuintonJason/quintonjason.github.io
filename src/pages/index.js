@@ -7,7 +7,7 @@ const featuredWork = [
     id: 'pine-design-system',
     title: 'Pine Design System',
     description:
-      "Kajabi's multi-platform design system powering consistent, accessible product experiences across 6 product teams and 40+ engineers. Pine includes web components, design tokens, accessibility standards, governance, migration tooling, documentation, and shared developer workflows.",
+      "Kajabi's multi-platform design system powering consistent, accessible product experiences, used by 40+ engineers across 12 product areas. Pine includes web components, design tokens, accessibility standards, governance, migration tooling, documentation, and shared developer workflows.",
     meta: 'Kajabi Design System',
     url: '/work/pine-design-system/',
     tags: [
@@ -149,12 +149,12 @@ const ActionLink = ({ to, children, className }) =>
 const Index = () => (
   <main className="home">
     <Helmet
-      title="Quinton Jason | Senior Design Engineer"
+      title="Quinton Jason | Design Systems Engineer | Design Engineer"
       meta={[
         {
           name: 'description',
           content:
-            'Quinton Jason is a Senior Design Engineer specializing in design systems, frontend architecture, accessibility, and AI-native product development.',
+            'Design systems engineer with 10+ years building frontend interfaces and component libraries.',
         },
       ]}
     />
@@ -162,8 +162,7 @@ const Index = () => (
       <div className="container home-hero__inner">
         <p className="home-hero__eyebrow">Quinton Jason</p>
         <h1 className="home-hero__title">
-          Senior Design Engineer specializing in design systems, frontend
-          architecture, and AI-native development.
+          Design Systems Engineer | Design Engineer
         </h1>
         <p className="home-hero__bio">
           I build systems that help product teams ship consistent, accessible
@@ -183,6 +182,9 @@ const Index = () => (
             className="button button--secondary"
           >
             View Quebert Case Study
+          </Link>
+          <Link to="/resume/" className="button button--secondary">
+            View Resume
           </Link>
           <ActionLink to="#pine-mcp" className="button button--secondary">
             View Pine MCP
@@ -257,8 +259,8 @@ const Index = () => (
           I build design systems for product teams, create AI workflows that
           help those systems scale, and teach web design through a learning
           platform built from my LSU curriculum. At Kajabi, I help evolve Pine,
-          a multi-platform design system used by 40+ engineers across 6 product
-          teams.
+          a multi-platform design system used by 40+ engineers across 12
+          product areas.
         </p>
         <Link to="/work/" className="text-link">
           View more work

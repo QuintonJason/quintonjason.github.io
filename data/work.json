@@ -1,8 +1,8 @@
 [
   {
     "title": "Pine Design System",
-    "summary": "Kajabi's multi-platform design system powering consistent, accessible product experiences across 6 product teams and 40+ engineers. My work helps Pine operate as product infrastructure: web components, semantic tokens, accessibility standards, governance, documentation, and shared developer workflows.",
-    "role": "Senior Design Engineer",
+    "summary": "Kajabi's multi-platform design system powering consistent, accessible product experiences, used by 40+ engineers across 12 product areas. My work helps Pine operate as product infrastructure: web components, semantic tokens, accessibility standards, governance, documentation, and shared developer workflows.",
+    "role": "Senior UX Developer (Design Systems)",
     "status": "Design system infrastructure",
     "links": [
       {
@@ -99,7 +99,7 @@
   {
     "title": "Dark Mode for Kajabi Admin",
     "summary": "A theming architecture project that helped dark mode scale across Kajabi Admin, including Rails views, React applications, Pine components, Sage legacy surfaces, TinyMCE iframes, semantic tokens, feature flags, and persistent user preferences.",
-    "role": "Senior UX Developer",
+    "role": "Senior UX Developer (Design Systems)",
     "status": "Platform theming infrastructure",
     "links": [
       {

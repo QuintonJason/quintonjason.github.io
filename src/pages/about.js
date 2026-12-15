@@ -48,7 +48,7 @@ const About = () => (
         {
           name: 'description',
           content:
-            'About Quinton Jason, a Senior Design Engineer focused on design systems, frontend architecture, accessibility, teaching, and AI-assisted workflows.',
+            'Design systems engineer with 10+ years building frontend interfaces and component libraries.',
         },
       ]}
     />
@@ -59,7 +59,8 @@ const About = () => (
           I work where design systems, frontend architecture, and teaching meet.
         </h1>
         <p>
-          I am a Senior Design Engineer focused on the architecture, tooling,
+          Design systems engineer with 10+ years building frontend interfaces
+          and component libraries. My work focuses on the architecture, tooling,
           standards, and collaboration models that help product teams ship
           consistent and accessible UI at scale.
         </p>

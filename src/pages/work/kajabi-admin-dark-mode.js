@@ -4,7 +4,7 @@ import Helmet from 'react-helmet'
 
 const projectDetails = [
   { label: 'Company', value: 'Kajabi' },
-  { label: 'Role', value: 'Senior UX Developer' },
+  { label: 'Role', value: 'Senior UX Developer (Design Systems)' },
   { label: 'Team', value: 'Design Systems' },
   { label: 'Timeline', value: '2025 to 2026' },
   { label: 'Platform', value: 'Kajabi Admin' },

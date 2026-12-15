@@ -19,7 +19,7 @@ const principles = [
     body:
       'The hard part is not building a component. The hard part is helping teams choose it, trust it, extend it, and avoid rebuilding it differently elsewhere.',
     context:
-      'Pine had to support 40+ engineers across 6 product teams while giving teams a practical path from Sage-era UI to a modern component system.',
+      'Pine had to support 40+ engineers across 12 product areas while giving teams a practical path from Sage-era UI to a modern component system.',
     links: [
       { label: 'Pine Design System', url: '/work/pine-design-system/' },
       { label: 'Kajabi Admin Dark Mode', url: '/work/kajabi-admin-dark-mode/' },

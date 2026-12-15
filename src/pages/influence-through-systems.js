@@ -275,8 +275,8 @@ const InfluenceThroughSystems = () => (
     <section className="home-section">
       <div className="container influence-proof">
         <p className="influence-proof__context">
-          These systems supported Pine's adoption across 40+ engineers and 6
-          product teams.
+          These systems supported Pine's adoption by 40+ engineers across 12
+          product areas.
         </p>
         <dl className="influence-proof-strip">
           {proofItems.map(item => (
