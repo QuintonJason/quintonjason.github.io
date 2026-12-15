@@ -1,7 +1,8 @@
 module.exports = {
   siteMetadata: {
     title: `Quinton Jason`,
-    description: `Senior Design Engineer focused on design systems, frontend architecture, accessibility, design tokens, teaching, and AI-native product workflows.`
+    siteUrl: `https://quintonjason.com`,
+    description: `Design systems engineer with 10+ years building frontend interfaces and component libraries.`
   },
   plugins: [
     `gatsby-plugin-sharp`,
@@ -49,6 +50,12 @@ module.exports = {
       resolve: `gatsby-plugin-react-helmet`,
       options: {
       }
+    },
+    {
+      resolve: `gatsby-plugin-sitemap`,
+      options: {
+        excludes: [`/404.html`],
+      },
     },
     /*{
       resolve: `gatsby-plugin-manifest`,
