@@ -49,12 +49,15 @@ const experience = [
       "Wrote Pine's architecture decision record for dark mode via semantic tokens and a custom lint rule (Stylelint plugin) that flags non-semantic token use in Pine's stylesheets.",
       'Enforce Pine adoption through code review, lint rules and Claude skill files in CI: new one-off UI that duplicates a design-system pattern blocks the merge, and legacy drift becomes tracked backlog tickets so product teams keep shipping.',
       'Added automated tests to Pine: axe accessibility checks run on all 252 Storybook stories, surfacing 71 existing WCAG issues for tracked remediation, backed by manual VoiceOver screen-reader testing.',
-      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives LLM coding agents data for 54 components and validates their UI against 29 rules; as a daily Claude Code user, also wrote the agent context files and rules for AI review and polish tasks. Its 47-case regression suite (27 known-bad, 20 known-good examples) gates every PR in CI.",
+      'Treat frontend performance as part of accessibility: lazy-load components and ship the smallest possible bundle so pages stay fast on slower devices and connections.',
+      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives AI coding agents data for 54 components and validates their UI against 29 rules; as a daily Claude Code user, also wrote the agent context files, repository instructions and reusable skills for AI review and polish tasks. Its 47-case regression suite (27 known-bad, 20 known-good examples) gates every PR in CI.",
       'Instrumented Pine MCP, which checks every UI-editing Claude Code agent session in the Kajabi product codebase: about 1,000 automatic validations a week; agents fix the specific mistake flagged on their very next try about 1 time in 3.',
       'Built the simple automation wizard end to end in React and Rails APIs; creators made about 20,000 automations in its first month after rollout, about 5,000 a week, with 99% of creates succeeding. Also shipped the email-series wizard.',
       "Built the analytics service and dashboard for Expert Agents, Kajabi's AI agents for creators, which creators load about 2,500 times a month; top committer to its AI-native member chat app (citations, floating button, theming) and built its resource file uploader ahead of launch.",
       'Contributed the most commits (71) to the Clubs engine (657 files), including upload and video resources; shipped behind a feature flag ahead of launch.',
       "Automated Code Connect validation and publishing, so Pine's 23 Figma mappings (about 60% of mappable components) reach Dev Mode on every merge; built the coverage tracker for the rest.",
+      'Build working prototypes on spike branches so product managers and stakeholders can try a concept at a real URL before the full build.',
+      'Mentor engineers and interview candidates for Kajabi.',
     ],
     caseStudies: [
       {
