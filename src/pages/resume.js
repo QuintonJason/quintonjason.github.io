@@ -16,7 +16,7 @@ const skills = [
   {
     category: 'Design systems',
     items:
-      'Web Components, Stencil, Storybook, semantic design tokens, theming and dark mode, component API design (slots, composition), semantic versioning and deprecations, Stylelint, code review',
+      'Web Components, Stencil, Storybook, semantic design tokens, theming and dark mode, component API design (slots, composition), semantic versioning and deprecations, Stylelint, Git, code review',
   },
   {
     category: 'Accessibility',
@@ -92,7 +92,7 @@ const experience = [
     endDate: '2020-10',
     bullets: [
       'Delivered accessible frontend systems and component libraries in Ember and PostCSS for enterprise client engagements.',
-      'Improved component adoption, documentation and delivery workflows with design and engineering partners.',
+      'Improved component adoption, documentation and delivery workflows with product managers, designers and engineers on short release cycles.',
     ],
   },
   {
