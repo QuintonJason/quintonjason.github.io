@@ -1,0 +1,8 @@
+# Used for pull request previews. GitHub Pages serves quintonjason.com,
+# so keep the Node version and build steps in line with .github/workflows.
+[build]
+  command = "npx sass src/css/styles.scss src/css/styles.css --no-source-map && npm run build"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "20"
