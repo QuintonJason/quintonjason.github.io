@@ -138,7 +138,7 @@ footer {
 }
 
 .footer-primary p {
-  color: var(--qj-color-muted);
+  color: var(--qj-color-text);
   font-size: 0.9rem;
   margin: 0.35rem 0 0;
 }
@@ -231,7 +231,7 @@ footer {
 }
 .post-landing-single span {
   font-style: italic;
-  color: #999;
+  color: var(--qj-color-muted);
 }
 
 /**************/
@@ -314,14 +314,14 @@ p {
 }
 
 a {
-  color: #41b649;
+  color: var(--qj-color-link);
   text-decoration: none;
   text-decoration-thickness: 0.08em;
   text-underline-offset: 0.2em;
   cursor: pointer;
 }
 a:hover, a:focus, a:active {
-  color: #41b649;
+  color: var(--qj-color-link-hover);
   text-decoration: underline;
 }
 
@@ -389,12 +389,12 @@ textarea {
 
 ::-moz-selection {
   color: #fff;
-  background: #41b649;
+  background: var(--qj-color-brand-fill);
 }
 
 ::selection {
   color: #fff;
-  background: #41b649;
+  background: var(--qj-color-brand-fill);
 }
 
 .clearfix:before,
@@ -1632,7 +1632,7 @@ footer {
 }
 
 .influence-proof-strip dt {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   font-family: "Montserrat", sans-serif;
   font-size: clamp(1.2rem, 2.5vw, 1.75rem);
   font-weight: 700;
