@@ -224,6 +224,8 @@ body,
 
 .layout-shell {
   display: grid;
+  /* Keeps wide content, like code, from stretching the page. */
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
 }
