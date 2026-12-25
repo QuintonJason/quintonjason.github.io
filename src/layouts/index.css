@@ -22,8 +22,9 @@
   z-index: 1000;
 }
 
+.skip-link:hover,
 .skip-link:focus {
-  color: #fff;
+  color: var(--qj-color-on-brand-fill);
   outline: 3px solid var(--qj-focus-ring);
   outline-offset: 2px;
   transform: translateY(0);
@@ -39,6 +40,7 @@
     /* Green behind white text. --qj-color-brand is too light for it (2.62:1). */
     --qj-color-brand-fill: var(--qds-color-brand-strong);
     --qj-color-brand-fill-hover: color-mix(in srgb, var(--qds-color-brand-strong), black 22%);
+    --qj-color-on-brand-fill: #fff;
     --qj-color-ink: var(--qds-color-ink);
     --qj-color-bg: var(--qds-color-surface);
     --qj-color-surface: var(--qds-color-surface);
@@ -70,6 +72,8 @@
     --qj-border: rgba(23, 32, 27, 0.12);
     --qj-border-strong: rgba(23, 32, 27, 0.22);
     --qj-shadow-card: var(--qds-shadow-subtle);
+    /* Cards that use this have never had a shadow, because it was undefined. */
+    --qj-shadow-subtle: none;
     /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
     --qj-focus-ring: var(--qds-color-brand-strong);
   }
@@ -88,7 +92,7 @@
     --qj-color-eyebrow: var(--qj-color-blue-dark);
     --qj-color-accent: var(--qj-color-accent-dark);
     --qj-color-brand-tint: rgba(102, 211, 109, 0.14);
-    /* Text on these is dark, not white: see .theme-dark .button--primary. */
+    --qj-color-on-brand-fill: #08140d;
     --qj-color-brand-fill: var(--qj-color-brand-active);
     --qj-color-brand-fill-hover: var(--qj-color-brand-active-strong);
     --qj-focus-ring: var(--qj-color-brand-active-strong);
@@ -328,6 +332,7 @@ body,
 }
 
 .theme-dark .skip-link,
+.theme-dark .skip-link:hover,
 .theme-dark .skip-link:focus {
   background: var(--qj-color-brand-active);
   color: var(--qj-color-surface-dark);

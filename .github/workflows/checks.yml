@@ -1,0 +1,38 @@
+name: Checks
+
+# Runs before merging. pages.yml builds and publishes after a merge to master.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Compile Sass
+        run: npx sass src/css/styles.scss src/css/styles.css --no-source-map
+      - name: Committed styles.css matches the Sass
+        run: git diff --exit-code src/css/styles.css
+      - name: Build
+        run: npm run build
+      - name: Internal links and CSS variables
+        run: npm run check:links
+      - name: Text contrast in light and dark mode
+        if: ${{ !cancelled() }}
+        run: npm run check:contrast
+      - name: Accessibility (axe) at desktop and phone widths
+        if: ${{ !cancelled() }}
+        run: npm run check:a11y

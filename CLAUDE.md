@@ -10,9 +10,12 @@ Needs Node 20 (Learn needs a newer one, so check `node -v`).
 npx sass src/css/styles.scss src/css/styles.css --no-source-map   # after any .scss edit
 npm run develop    # http://localhost:8000
 npm run build      # production build into public/
+npm run check:links      # links and CSS variables; needs a build first
+npm run check:contrast   # text contrast in both themes; needs a build first
+npm run check:a11y       # axe on every page; needs a build first
 ```
 
-There are no tests or linter: `npm test` always fails. Before opening a pull request, run the Sass command and the build, then look at the changed pages in light and dark mode. Netlify builds a preview for each pull request. **Merging to `master` deploys the live site**, so work on a branch.
+There are no unit tests or linter: `npm test` always fails. Before opening a pull request, run the Sass command, the build and the three checks, then look at the changed pages in light and dark mode. GitHub runs the checks on each pull request, and Netlify builds a preview. If a page looks out of date after a build, run `npx gatsby clean` and build again. **Merging to `master` deploys the live site**, so work on a branch.
 
 ## This repo is public
 
@@ -47,6 +50,8 @@ The resume page and the PDF are separate, so a change to one usually means updat
 
 - `src/css/styles.css` is generated and committed. Edit the `.scss` files, run the Sass command, and commit both. Most page styles are in `custom.scss`.
 - Colors are `--qj-*` variables in `src/layouts/index.css`, mostly mapped from the `quebert-design-system` package. A color that should change across all of Quinton's sites belongs in Quebert, not here.
+- Put `--qj-color-brand-fill` behind text, never `--qj-color-brand`, which is too light for white text (2.62:1). Text on it uses `--qj-color-on-brand-fill`.
+- `check:contrast` can't see text over images or gradients, or text that appears after a click. Check those by eye.
 - Dark mode has two parts: `data-theme="dark"` on `<html>` switches the variables, and `.theme-dark` rules in `index.css` adjust individual components. A new color needs to work in both themes.
 - Some rules in `index.css` are inside `@layer`. Any normal rule outside a layer beats them, whatever the selector, including everything in `styles.css`. If a layered rule has no effect, look there first.
 - A few older components use styled-components. Use the stylesheets for new work.

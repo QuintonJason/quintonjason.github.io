@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'gatsby'
 
 const NotFoundPage = () => (
-  <div className="container page-hero">
+  <main className="container page-hero">
     <p className="section-heading__eyebrow">404</p>
     <h1>That page is not here.</h1>
     <p>
@@ -17,7 +17,7 @@ const NotFoundPage = () => (
         View writing
       </Link>
     </p>
-  </div>
+  </main>
 )
 
 export default NotFoundPage

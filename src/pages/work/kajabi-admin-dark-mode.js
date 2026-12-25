@@ -278,7 +278,7 @@ const KajabiAdminDarkMode = () => (
           >
             <article className="code-card code-card--single">
               <h3>Shared contract</h3>
-              <pre>
+              <pre tabIndex="0">
                 <code>{`<html data-theme="dark">`}</code>
               </pre>
             </article>
@@ -310,7 +310,7 @@ const KajabiAdminDarkMode = () => (
                 <p>
                   Hardcoded values made theme behavior a local styling problem.
                 </p>
-                <pre>
+                <pre tabIndex="0">
                   <code>{`background: #ffffff;
 color: #222222;`}</code>
                 </pre>
@@ -318,7 +318,7 @@ color: #222222;`}</code>
               <article className="code-card">
                 <h3>After</h3>
                 <p>Semantic tokens made theme behavior a system contract.</p>
-                <pre>
+                <pre tabIndex="0">
                   <code>{`background: var(--pine-color-background-container);
 color: var(--pine-color-text);`}</code>
                 </pre>

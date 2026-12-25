@@ -1709,7 +1709,7 @@ footer {
 }
 
 .influence-scale-workflow li:not(:last-child)::after {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "↓";
   font-size: 1.1rem;
   font-weight: 700;
@@ -1818,7 +1818,7 @@ footer {
 }
 
 .migration-tool-loop li:not(:last-child)::after {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "→";
   font-weight: 700;
   position: absolute;
@@ -2264,9 +2264,9 @@ footer {
 
 .rollout-diagram span {
   align-items: center;
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   border-radius: 50%;
-  color: #fff;
+  color: var(--qj-color-on-brand-fill);
   display: inline-flex;
   font-family: "Montserrat", sans-serif;
   font-size: 0.75rem;
@@ -2410,7 +2410,7 @@ footer {
 }
 
 .artifact-step:not(:last-child)::after {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "→";
   font-size: 1.25rem;
   font-weight: 700;
@@ -2475,7 +2475,7 @@ footer {
 }
 
 .architecture-map li::after {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   font-size: 1.15rem;
   position: absolute;
   z-index: 1;
@@ -2518,7 +2518,7 @@ footer {
 }
 
 .architecture-map__pine::before {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "→";
   font-size: 1.35rem;
   position: absolute;
@@ -2626,9 +2626,9 @@ footer {
 
 .system-diagram span {
   align-items: center;
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   border-radius: 50%;
-  color: #fff;
+  color: var(--qj-color-on-brand-fill);
   display: inline-flex;
   font-family: "Montserrat", sans-serif;
   font-size: 0.78rem;
@@ -2671,9 +2671,9 @@ footer {
 
 .workflow-diagram span {
   align-items: center;
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   border-radius: 50%;
-  color: #fff;
+  color: var(--qj-color-on-brand-fill);
   display: inline-flex;
   font-family: "Montserrat", sans-serif;
   font-size: 0.78rem;
@@ -2763,7 +2763,7 @@ footer {
 
 .system-workflow-card__flow li:not(:last-child)::after {
   bottom: -0.78rem;
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "↓";
   font-size: 0.95rem;
   left: 1rem;
@@ -2890,7 +2890,7 @@ footer {
 
 .decision-flow li:not(:last-child)::after {
   bottom: -0.9rem;
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: "↓";
   font-size: 1rem;
   left: 1.5rem;
@@ -3054,7 +3054,7 @@ footer {
 }
 
 .mcp-flow-diagram li:not(:last-child)::after {
-  color: var(--qj-color-brand);
+  color: var(--qj-color-link);
   content: ">";
   position: absolute;
   right: 1rem;

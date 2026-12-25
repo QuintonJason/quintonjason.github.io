@@ -4,28 +4,28 @@ import { graphql } from 'gatsby'
 export default ({ data }) => {
   const gist = data.gistsJson
   return (
-    <div className="gist_single">
-      <p>{gist.description}</p>
+    <main className="container gist_single">
+      <h1>{gist.description}</h1>
       <iframe
-        src={`https://gist.github.com/${gist.username}/${gist.id}.pibb`}
+        src={`https://gist.github.com/${gist.username}/${gist.jsonId}.pibb`}
         title={gist.description}
         width="100%"
         height="600"
         loading="lazy"
       />
       <p>
-        <a href={`https://gist.github.com/${gist.username}/${gist.id}`}>
+        <a href={`https://gist.github.com/${gist.username}/${gist.jsonId}`}>
           View gist on GitHub
         </a>
       </p>
-    </div>
+    </main>
   )
 }
 
 export const query = graphql`
   query GistQuery($slug: String!) {
     gistsJson(fields: { slug: { eq: $slug } }) {
-      id
+      jsonId
       username
       description
     }

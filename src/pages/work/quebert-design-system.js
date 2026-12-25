@@ -179,7 +179,7 @@ const QuebertDesignSystemCaseStudy = () => (
                 <p>Components and layouts remain specific to each application.</p>
               </li>
             </ol>
-            <pre className="quebert-code">
+            <pre className="quebert-code" tabIndex="0">
               <code>{`@import "quebert-design-system/tokens.css";
 
 :root {
