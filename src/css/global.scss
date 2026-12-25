@@ -72,7 +72,7 @@ p {
 }
 
 a {
-  color: $green;
+  color: var(--qj-color-link);
   text-decoration: none;
   text-decoration-thickness: .08em;
   text-underline-offset: .2em;
@@ -80,7 +80,7 @@ a {
   &:hover,
   &:focus,
   &:active {
-    color: $green;
+    color: var(--qj-color-link-hover);
     text-decoration: underline;
   }
 }
@@ -151,11 +151,11 @@ textarea {
 // Specify the color of the selection
 ::-moz-selection {
   color: $white;
-  background: $green;
+  background: var(--qj-color-brand-fill);
 }
 ::selection {
   color: $white;
-  background: $green;
+  background: var(--qj-color-brand-fill);
 }
 
 // Nicolas Gallagher's micro clearfix hack

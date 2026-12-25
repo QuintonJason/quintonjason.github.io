@@ -51,7 +51,8 @@
     --qj-color-link: var(--qj-color-brand-fill);
     --qj-color-link-hover: var(--qj-color-brand-fill-hover);
     --qj-color-eyebrow: var(--qds-color-accent);
-    --qj-color-accent: var(--qds-color-highlight);
+    /* Darker gold for text. Quebert's is too light on white (2.37:1). */
+    --qj-color-accent: color-mix(in srgb, var(--qds-color-highlight), black 38%);
     --qj-color-surface-dark: var(--qds-color-surface);
     --qj-color-surface-dark-raised: var(--qds-color-surface-raised);
     --qj-color-surface-dark-muted: var(--qds-color-surface-soft);

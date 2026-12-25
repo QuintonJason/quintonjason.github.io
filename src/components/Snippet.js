@@ -18,7 +18,7 @@ const SnippetLi = styled(Li)`
 `
 const SnippetDate = styled(P)`
   font-style: italic;
-  color: #999;
+  color: var(--qj-color-muted);
   margin-top: 0;
   ${media.phone`
 			margin-top: .15rem;
