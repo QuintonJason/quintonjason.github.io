@@ -4,7 +4,7 @@ Quinton's portfolio and writing site, live at quintonjason.com. Gatsby 5 and Rea
 
 ## Commands
 
-Needs Node 20 (Learn needs a newer one, so check `node -v`).
+Needs Node 22.12 or newer; GitHub and Netlify build on 22.24.0. Check `node -v` first.
 
 ```sh
 npx sass src/css/styles.scss src/css/styles.css --no-source-map   # after any .scss edit
