@@ -5,13 +5,13 @@ date: "2014-10-25"
 
 The Zalandas website is currently going through a redesign. The vector graphics movement is so strong, you can't help but join the party. We are transitioning to SVG like all the cool kids because of the advantages it contains over raster images: scalability, accessibility, and file-size efficiency. The best place to start would be our logo.
 
-### Why go SVG?
+## Why go SVG?
 
 Our logo was created in Adobe Illustrator, so it's already in vector format. We had to change our thinking from using the raster logo as the primary image to using it as a fallback option. It was waiting for us to show it off all of it's scalable glory. Through the principle of [progressive enhancement](http://en.wikipedia.org/wiki/Progressive_enhancement), we are doing our clients a disservice by not taking advantage of this technology in [supported browsers](http://caniuse.com/#feat=svg). Those with unsupported browsers have already been looking at raster graphics this entire time anyway, so we'll choose to display those as a fallback.
 
 Aside from SVG looking sharp, it has another level of functionality through animation. Researching some of the possibilities that SVG animation provides lead me to [Jake Archibald's technique](http://jakearchibald.com/2013/animated-line-drawing-svg/) which involved animating `stroke-dasharray` using `stroke-dashoffset`
 
-### Animation
+## Animation
 
 Animating SVG requires that SVG to be use inline, not as a background-image. We chose to style the SVG using an external stylesheet to try and keep markup as clean as possible. With all of SVG's greatness, it leaves your markup a bit messy, even with optimization(). It handles gzip well [compressing at 80% on average](http://www.w3.org/TR/SVG/minimize.html), so page load won't really be affected.
 
@@ -52,7 +52,7 @@ Once targeted you can apply a keyframe animation which reduces the `stroke-dasho
 
 It's important to note the `forwards` value for the `animation-fill-mode`. This causes the animation to remain in it's final state once the animation is completed. Otherwise the `stroke-dashoffset` would return to it's original value, causing the logo to disappear.
 
-### Pitfalls with IE
+## Pitfalls with IE
 
 Our fallback method of choice was to use <a href="http://modernizr.com/">Modernizr for feature detection</a>. The problem with this approach that SVG is supported in IE9+, so our Modernizr test will fail and not swap out the SVG with a png fallback. This is only an issue because we chose to use CSS3 animations, instead of using a Javascript SVG library like [Snap.svg](http://snapsvg.io/)
 

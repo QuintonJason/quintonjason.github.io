@@ -54,17 +54,19 @@ class BlogPostTemplate extends React.Component {
 
   render() {
     const post = this.props.data.markdownRemark
+    // Lets keyboard users scroll code samples that are wider than the page.
+    const html = post.html.replace(/<pre /g, '<pre tabindex="0" ')
 
     return (
-      <div className="blog_single">
+      <main className="blog_single">
         <h1>{post.frontmatter.title}</h1>
         <div
           ref={node => {
             this.postContent = node
           }}
-          dangerouslySetInnerHTML={{ __html: post.html }}
+          dangerouslySetInnerHTML={{ __html: html }}
         />
-      </div>
+      </main>
     )
   }
 }

@@ -18,7 +18,8 @@ exports.onCreateNode = ({ node, getNode, actions }) => {
     // Add slug as a field on the node.
     createNodeField({ node, name: "slug", value: slug });
   } else if (node.internal.type === "GistsJson") {
-    slug = `/snippets/${node.id}`;
+    // The gist's own id. node.id is one Gatsby makes up, which no link uses.
+    slug = `/snippets/${node.jsonId || node.id}/`;
     // Add slug as a field on the node.
     createNodeField({ node, name: "slug", value: slug });
   } else if (node.internal.type === "IgPostsJson") {

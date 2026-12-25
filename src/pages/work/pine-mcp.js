@@ -184,7 +184,7 @@ const FlowDiagram = () => (
 )
 
 const CodeBlock = ({ children }) => (
-  <pre>
+  <pre tabIndex="0">
     <code>{children}</code>
   </pre>
 )

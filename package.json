@@ -35,12 +35,17 @@
   "scripts": {
     "build": "gatsby build",
     "postbuild": "node scripts/copy-sitemap.js",
+    "check:a11y": "node scripts/check-a11y.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "check:links": "node scripts/check-links.mjs",
     "develop": "gatsby develop",
     "format": "prettier --trailing-comma es5 --no-semi --single-quote --write \"src/**/*.js\"",
     "scrape:instagram": "node instagramScrape.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
     "prettier": "^1.9.2",
     "sass": "^1.97.3"
   },

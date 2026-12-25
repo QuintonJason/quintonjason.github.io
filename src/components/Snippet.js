@@ -32,7 +32,7 @@ const Snippet = props => {
       <a
         className="snippet__link"
         data-id={props.id}
-        href={`/snippets/${props.id}`}
+        href={`/snippets/${props.id}/`}
       >
         {props.description}
       </a>

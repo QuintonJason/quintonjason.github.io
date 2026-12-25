@@ -24,6 +24,7 @@ export default ({ data }) => {
           },
         ]}
       />
+      <h1 className="hide-text">Calligraphy from {formatDate(post.date)}</h1>
       <Link to="/calligraphy/" className="text-link">
         Back to calligraphy
       </Link>
