@@ -83,7 +83,7 @@
 }
 
 .button {
-  border: 2px solid var(--qj-color-brand);
+  border: 2px solid var(--qj-color-brand-fill);
   border-radius: 4px;
   display: inline-block;
   font-family: $mont;
@@ -102,15 +102,16 @@
 }
 
 .button--primary {
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   color: $white;
 }
 
 .button--primary:hover,
+.button--primary:focus,
 .button--primary:active {
   color: $white;
-  background: var(--qj-color-brand-hover);
-  border-color: var(--qj-color-brand-hover);
+  background: var(--qj-color-brand-fill-hover);
+  border-color: var(--qj-color-brand-fill-hover);
 }
 
 .button--secondary {
@@ -119,8 +120,10 @@
 }
 
 .button--secondary:hover,
+.button--secondary:focus,
 .button--secondary:active {
   background: var(--qj-color-brand-tint);
+  color: var(--qj-color-link-hover);
 }
 
 .home-section {
@@ -2532,7 +2535,7 @@
 }
 
 .btn {
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   border: 0;
   border-radius: 4px;
   color: $white;
@@ -2544,7 +2547,7 @@
 
 .btn:hover,
 .btn:focus {
-  background: var(--qj-color-brand-hover);
+  background: var(--qj-color-brand-fill-hover);
 }
 
 @include desktop {
