@@ -22,10 +22,6 @@ There are no unit tests or linter: `npm test` always fails. Before opening a pul
 - Never run `git add .` or `git add -A`. Untracked folders here are separate, private projects. Add files by name, don't edit those folders unless asked, and don't name them in commits or pull requests.
 - Don't publish anything internal about an employer.
 
-## Ignore the old build files
-
-Nearly 800 tracked files outside the source folders (`app-*.js`, `commons-*.js`, `index.html`, `about/`, `calligraphy/` and so on) are left over from an old way of deploying. The live site is built from `src/`, `data/` and `static/`. Don't edit the old files, and limit searches to those three folders.
-
 ## Where content lives
 
 | To change | Edit |
