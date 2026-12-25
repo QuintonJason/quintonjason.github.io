@@ -24,6 +24,10 @@
 .header-nav .header-link.active{
 	color: var(--qj-color-link-hover);
 }
+.header-nav .header-link.active{
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+}
 
 @include phone {
 	.header-wrapper{

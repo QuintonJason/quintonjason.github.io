@@ -9,7 +9,7 @@
 @layer tokens, base, layout, components, utilities, enhancements, accessibility, overrides;
 
 .skip-link {
-  background: var(--qj-color-brand);
+  background: var(--qj-color-brand-fill);
   color: #fff;
   font-family: Montserrat, sans-serif;
   font-weight: 700;
@@ -25,6 +25,7 @@
 .skip-link:focus {
   color: #fff;
   outline: 3px solid var(--qj-focus-ring);
+  outline-offset: 2px;
   transform: translateY(0);
 }
 
@@ -35,6 +36,9 @@
     --qj-color-brand-active: #66d36d;
     --qj-color-brand-active-strong: #8be691;
     --qj-color-brand-tint: var(--qds-color-brand-tint);
+    /* Green behind white text. --qj-color-brand is too light for it (2.62:1). */
+    --qj-color-brand-fill: var(--qds-color-brand-strong);
+    --qj-color-brand-fill-hover: color-mix(in srgb, var(--qds-color-brand-strong), black 22%);
     --qj-color-ink: var(--qds-color-ink);
     --qj-color-bg: var(--qds-color-surface);
     --qj-color-surface: var(--qds-color-surface);
@@ -44,8 +48,8 @@
     --qj-color-text: var(--qds-color-text);
     --qj-color-heading: var(--qds-color-ink);
     --qj-color-muted: var(--qds-color-muted);
-    --qj-color-link: var(--qds-color-brand);
-    --qj-color-link-hover: var(--qds-color-brand-hover);
+    --qj-color-link: var(--qj-color-brand-fill);
+    --qj-color-link-hover: var(--qj-color-brand-fill-hover);
     --qj-color-eyebrow: var(--qds-color-accent);
     --qj-color-accent: var(--qds-color-highlight);
     --qj-color-surface-dark: var(--qds-color-surface);
@@ -65,7 +69,8 @@
     --qj-border: rgba(23, 32, 27, 0.12);
     --qj-border-strong: rgba(23, 32, 27, 0.22);
     --qj-shadow-card: var(--qds-shadow-subtle);
-    --qj-focus-ring: var(--qds-color-focus-ring);
+    /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
+    --qj-focus-ring: var(--qds-color-brand-strong);
   }
 
   [data-theme="dark"] {
@@ -82,6 +87,10 @@
     --qj-color-eyebrow: var(--qj-color-blue-dark);
     --qj-color-accent: var(--qj-color-accent-dark);
     --qj-color-brand-tint: rgba(102, 211, 109, 0.14);
+    /* Text on these is dark, not white: see .theme-dark .button--primary. */
+    --qj-color-brand-fill: var(--qj-color-brand-active);
+    --qj-color-brand-fill-hover: var(--qj-color-brand-active-strong);
+    --qj-focus-ring: var(--qj-color-brand-active-strong);
     --qj-border-subtle: var(--qj-border-dark-subtle);
     --qj-border: var(--qj-border-dark);
     --qj-border-strong: var(--qj-border-dark-strong);
@@ -286,8 +295,8 @@ body,
 }
 
 .theme-toggle:focus {
-  box-shadow: 0 0 0 3px var(--qj-focus-ring);
-  outline: 0;
+  outline: 3px solid var(--qj-focus-ring);
+  outline-offset: 2px;
 }
 
 .theme-toggle__icon {
