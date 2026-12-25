@@ -21,7 +21,7 @@ A design systems engineer's own site is part of the evidence. It should use the 
 
 ## Run it locally
 
-Requires Node 20.
+Requires Node 22.12 or newer.
 
 ```sh
 npm ci
