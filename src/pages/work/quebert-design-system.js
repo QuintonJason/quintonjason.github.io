@@ -114,7 +114,7 @@ const QuebertDesignSystemCaseStudy = () => (
               </div>
               <div>
                 <dt>Package</dt>
-                <dd>quebert-design-system@0.1.0</dd>
+                <dd>quebert-design-system@0.1.3</dd>
               </div>
               <div>
                 <dt>Scope</dt>
