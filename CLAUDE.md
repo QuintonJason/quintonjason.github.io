@@ -17,6 +17,8 @@ npm run check:a11y       # axe and sideways scrolling on every page; needs a bui
 
 There are no unit tests or linter: `npm test` always fails. Before opening a pull request, run the Sass command, the build and the three checks, then look at the changed pages in light and dark mode. GitHub runs the checks on each pull request, and Netlify builds a preview. If a page looks out of date after a build, run `npx gatsby clean` and build again. **Merging to `master` deploys the live site**, so work on a branch.
 
+If the change touches styles, markup or Quebert tokens, also run the `design-review` skill once the checks pass, before opening the pull request and without being asked. Fix or report what it finds, and say in the summary that it ran. It's Quinton's personal skill, so if it isn't available (in a cloud session, for example), say it was skipped.
+
 ## This repo is public
 
 - Never run `git add .` or `git add -A`. Untracked folders here are separate, private projects. Add files by name, don't edit those folders unless asked, and don't name them in commits or pull requests.
