@@ -401,7 +401,7 @@
   display: grid;
   gap: .85rem;
   grid-template-rows: auto auto 1fr auto;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .experiment-card span {
@@ -573,7 +573,7 @@
 }
 
 .signal-card {
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .signal-card dt {
@@ -767,7 +767,7 @@
   border-radius: 8px;
   box-shadow: var(--qj-shadow-subtle);
   margin-bottom: 2rem;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .work-principles-callout {
@@ -780,7 +780,7 @@
 .work-principles-callout__links {
   display: flex;
   flex-wrap: wrap;
-  gap: .75rem 1.25rem;
+  gap: .75rem var(--qj-space-5);
   justify-content: flex-end;
 }
 
@@ -836,9 +836,9 @@
   border-radius: 8px;
   color: var(--qj-color-text);
   display: grid;
-  gap: 1.25rem;
+  gap: var(--qj-space-5);
   grid-template-columns: 4rem minmax(0, 1fr);
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .principle-card__number {
@@ -944,9 +944,9 @@
   border-radius: 8px;
   color: var(--qj-color-text-dark);
   display: grid;
-  gap: 1.25rem 2rem;
+  gap: var(--qj-space-5) 2rem;
   grid-template-columns: minmax(220px, .8fr) minmax(0, 1.4fr);
-  padding: clamp(1.25rem, 4vw, 2rem);
+  padding: clamp(var(--qj-space-5), 4vw, 2rem);
 }
 
 .influence-scale-workflow .section-heading__eyebrow,
@@ -1002,8 +1002,8 @@
   border-radius: 8px;
   box-shadow: var(--qj-shadow-subtle);
   display: grid;
-  gap: clamp(1.25rem, 3vw, 1.75rem);
-  padding: clamp(1.25rem, 4vw, 2rem);
+  gap: clamp(var(--qj-space-5), 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 4vw, 2rem);
 }
 
 .influence-artifact code {
@@ -1144,7 +1144,7 @@
   border-radius: 8px;
   box-shadow: var(--qj-shadow-subtle);
   color: var(--qj-color-text);
-  padding: clamp(1.25rem, 3vw, 1.5rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.5rem);
 }
 
 .influence-example-card h3 {
@@ -1200,7 +1200,7 @@
 
 .case-study-sidebar {
   align-self: start;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .case-study-sidebar dl {
@@ -1249,7 +1249,7 @@
   border-bottom: 1px solid var(--qj-border-dark);
   border-top: 1px solid var(--qj-border-dark);
   color: var(--qj-color-text-dark);
-  padding: clamp(1.25rem, 3vw, 2rem) 0;
+  padding: clamp(var(--qj-space-5), 3vw, 2rem) 0;
 }
 
 .proof-strip--case-study {
@@ -1404,7 +1404,7 @@
   color: var(--qj-color-text);
   margin: 0;
   min-height: 100%;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .future-evidence h3 {
@@ -1601,7 +1601,7 @@
 .theme-contract-diagram__root {
   background: var(--qj-color-surface);
   border-bottom: 1px solid var(--qj-border);
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
   text-align: center;
 }
 
@@ -1655,7 +1655,7 @@
   border-left: 4px solid var(--qj-color-brand);
   border-radius: 10px;
   margin-top: 1rem;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .evidence-callout strong {
@@ -1816,7 +1816,7 @@
   border: 1px solid var(--qj-border);
   border-radius: 8px;
   margin: 0;
-  padding: 1.25rem 1.25rem 1.25rem 2.5rem;
+  padding: var(--qj-space-5) var(--qj-space-5) var(--qj-space-5) 2.5rem;
 }
 
 .proof-artifact-section {
@@ -1834,7 +1834,7 @@
   border-left: 5px solid var(--qj-color-brand);
   border-radius: 10px;
   margin: 2rem 0;
-  padding: clamp(1.25rem, 3vw, 2rem);
+  padding: clamp(var(--qj-space-5), 3vw, 2rem);
 }
 
 .reflection-section blockquote p {
@@ -1997,7 +1997,7 @@
   display: grid;
   gap: 1.5rem;
   grid-template-columns: minmax(0, .86fr) minmax(320px, 1.14fr);
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .system-workflow-card__content span {
@@ -2065,7 +2065,7 @@
   background: var(--qj-color-surface-raised);
   border: 1px solid var(--qj-border);
   border-radius: 8px;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .mcp-artifact article {
@@ -2117,7 +2117,7 @@
   border: 1px solid var(--qj-border);
   border-radius: 8px;
   color: var(--qj-color-text);
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .practice-card h3 {
@@ -2200,7 +2200,7 @@
 }
 
 .code-card {
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .code-card--single {
@@ -2264,7 +2264,7 @@
 
 .mcp-docs-comparison article {
   border-top: 4px solid var(--qj-border-strong);
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .mcp-docs-comparison article:last-child {
@@ -2347,15 +2347,15 @@
 .mcp-example-stack {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1.25rem;
+  gap: var(--qj-space-5);
   margin-top: 1.5rem;
 }
 
 .mcp-example {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1.25rem;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
+  gap: var(--qj-space-5);
+  padding: clamp(var(--qj-space-5), 3vw, 1.75rem);
 }
 
 .mcp-example--spotlight {
@@ -2405,7 +2405,7 @@
   background: var(--qj-color-surface-raised);
   border: 1px solid var(--qj-border);
   border-radius: 10px;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .mcp-more-examples summary {
@@ -2420,7 +2420,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
-  margin-top: 1.25rem;
+  margin-top: var(--qj-space-5);
 }
 
 .mcp-short-example {
@@ -2428,7 +2428,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .mcp-short-example p {
@@ -2444,7 +2444,7 @@
 
 .mcp-review-shift article {
   box-shadow: none;
-  padding: 1.25rem;
+  padding: var(--qj-space-5);
 }
 
 .mcp-review-shift article:last-child {
@@ -2760,7 +2760,7 @@
 .resume-page__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: .75rem 1.25rem;
+  gap: .75rem var(--qj-space-5);
 }
 
 .resume-page__actions {
@@ -2777,8 +2777,8 @@
 
 .resume-entry {
   border-top: 1px solid var(--qj-border);
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
+  margin-top: var(--qj-space-5);
+  padding-top: var(--qj-space-5);
 }
 
 .resume-entry h3 {
