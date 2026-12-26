@@ -9,7 +9,7 @@
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: flex-end;
-	gap: .75rem 1.25rem;
+	gap: .75rem var(--qj-space-5);
 	margin-top: 0;
 }
 .header-nav .header-link{

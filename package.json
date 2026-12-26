@@ -21,7 +21,7 @@
     "lodash": "4.18.1",
     "mkdirp": "^1.0.4",
     "progress": "^2.0.0",
-    "quebert-design-system": "^0.1.2",
+    "quebert-design-system": "^0.1.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-helmet": "^6.1.0",

@@ -74,6 +74,7 @@
     --qj-shadow-card: var(--qds-shadow-subtle);
     /* Cards that use this have never had a shadow, because it was undefined. */
     --qj-shadow-subtle: none;
+    --qj-space-5: var(--qds-space-5);
     /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
     --qj-focus-ring: var(--qds-color-brand-strong);
   }
