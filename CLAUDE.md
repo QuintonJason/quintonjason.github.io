@@ -34,6 +34,7 @@ If the change touches styles, markup or Quebert tokens, also run the `design-rev
 | Resume page | `src/pages/resume.js` |
 | Resume download | `static/quinton-jason-resume.pdf` |
 | Blog posts | `src/pages/posts/<date-title>/index.md`; the folder name becomes the URL |
+| Blog post images | `static/images/`, linked as `/images/<file>`; files beside a post are not copied, and nothing resizes them |
 | Snippets, calligraphy | `data/gists.json`, `data/igPosts.json` |
 | Header, footer, site-wide metadata | `src/components/Header.js`, `src/layouts/index.js` |
 
