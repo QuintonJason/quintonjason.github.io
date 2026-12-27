@@ -10,10 +10,7 @@
     "gatsby-plugin-sharp": "^5.14.0",
     "gatsby-plugin-sitemap": "^6.16.0",
     "gatsby-plugin-styled-components": "^6.14.0",
-    "gatsby-remark-copy-linked-files": "^6.14.0",
-    "gatsby-remark-images": "^7.14.0",
     "gatsby-remark-prismjs": "^7.14.0",
-    "gatsby-remark-responsive-iframe": "^6.14.0",
     "gatsby-source-filesystem": "^5.14.0",
     "gatsby-transformer-json": "^5.14.0",
     "gatsby-transformer-remark": "^6.14.0",
@@ -70,8 +67,8 @@
     "webpack-dev-middleware": "^7.4.6",
     "sharp": "^0.35.5",
     "css-what": "^8.1.0",
-    "cheerio": {
-      "parse5": "^8.1.1"
-    }
+    "css-select": "^7.0.0",
+    "domutils": "^4.1.2",
+    "query-string": "^10.0.1"
   }
 }
