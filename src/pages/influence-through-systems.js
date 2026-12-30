@@ -165,10 +165,10 @@ const proofItems = [
   {
     value: '6',
     label: 'Product Teams',
-    detail: 'Supported',
+    detail: 'Across 12 product areas',
   },
   {
-    value: '40',
+    value: '54',
     label: 'Components',
     detail: 'Maintained',
   },
