@@ -11,10 +11,10 @@ const workSignals = [
   },
   {
     value: '6',
-    label: 'product teams',
+    label: 'product teams across 12 areas',
   },
   {
-    value: '40',
+    value: '54',
     label: 'components',
   },
   {

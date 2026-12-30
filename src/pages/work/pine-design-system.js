@@ -4,8 +4,8 @@ import PageMeta from '../../components/PageMeta'
 
 const metrics = [
   { value: '40+', label: 'engineers supported' },
-  { value: '6', label: 'product teams' },
-  { value: '40', label: 'components' },
+  { value: '6', label: 'product teams across 12 areas' },
+  { value: '54', label: 'components' },
   { value: '4-repo', label: 'design system architecture' },
 ]
 
