@@ -148,6 +148,32 @@ const decisionSummary = [
   'Persistent labels and system-managed form accessibility',
 ]
 
+// These numbers also appear on the resume page and in the resume PDF.
+const results = [
+  { value: '54', label: 'components with data for AI agents' },
+  { value: '29', label: 'rules checked against generated UI' },
+  { value: '~1,000', label: 'automatic validations a week' },
+  { value: '47', label: 'regression cases on every pull request' },
+]
+
+const resultNotes = [
+  {
+    title: 'Tested both ways',
+    text:
+      'the regression suite has 27 known-bad and 20 known-good examples, so it covers missed mistakes and false alarms.',
+  },
+  {
+    title: 'Early self-correction',
+    text:
+      'when a check flags a mistake, agents fix it on their next try about 1 time in 3.',
+  },
+  {
+    title: "What this doesn't show yet",
+    text:
+      'these numbers measure use and coverage, not time saved or fewer review comments.',
+  },
+]
+
 const outcomes = [
   'More consistent component selection',
   'Better token usage',
@@ -517,20 +543,33 @@ const PineMcpCaseStudy = () => (
             </div>
           </section>
 
-          <section className="evidence-section evidence-section--outcomes">
-            <div className="evidence-section__content">
-              <p className="section-heading__eyebrow">
-                Observed Workflow Outcomes
-              </p>
-              <h2>The value is qualitative, but concrete.</h2>
+          <section className="proof-artifact-section">
+            <div className="section-heading">
+              <p className="section-heading__eyebrow">Results</p>
+              <h2>Pine's rules now run where the code gets written.</h2>
               <p>
-                I am not presenting adoption numbers or measured business impact
-                here. The defensible outcome is a clearer workflow:
-                system-specific decisions become available inside AI-assisted
-                development instead of appearing only as review feedback.
+                I expanded Pine MCP and instrumented it, so its use can be
+                measured. It now checks every Claude Code session that edits UI
+                in Kajabi's product codebase.
               </p>
             </div>
-            <ul className="outcome-list outcome-list--evidence">
+            <dl className="signal-grid">
+              {results.map(item => (
+                <div className="signal-card" key={item.label}>
+                  <dt>{item.value}</dt>
+                  <dd>{item.label}</dd>
+                </div>
+              ))}
+            </dl>
+            <ul className="outcome-list">
+              {resultNotes.map(item => (
+                <li key={item.title}>
+                  <strong>{item.title}:</strong> {item.text}
+                </li>
+              ))}
+            </ul>
+            <h3>What changed in the workflow</h3>
+            <ul className="outcome-list">
               {outcomes.map(item => <li key={item}>{item}</li>)}
             </ul>
           </section>
