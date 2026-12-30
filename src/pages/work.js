@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 import work from '../../data/work.json'
 
@@ -150,15 +150,9 @@ const WorkEntry = ({ item, featured = false }) => (
 
 const Work = () => (
   <main className="work-page">
-    <Helmet
+    <PageMeta
       title="Work | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'Selected work from Quinton Jason across design systems, frontend architecture, accessibility, developer experience, and AI-assisted design system workflows.',
-        },
-      ]}
+      description="Selected work from Quinton Jason across design systems, frontend architecture, accessibility, developer experience, and AI-assisted design system workflows."
     />
     <section className="page-hero">
       <div className="container">

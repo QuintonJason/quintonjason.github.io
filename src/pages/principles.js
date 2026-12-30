@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const principles = [
   {
@@ -89,15 +89,9 @@ const PrincipleLink = ({ link }) =>
 
 const Principles = () => (
   <main className="principles-page">
-    <Helmet
+    <PageMeta
       title="Notes From Building Systems | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'Design systems principles from Quinton Jason on governance, adoption, dark mode, AI-assisted development, teaching, and frontend architecture.',
-        },
-      ]}
+      description="Design systems principles from Quinton Jason on governance, adoption, dark mode, AI-assisted development, teaching, and frontend architecture."
     />
     <section className="page-hero principles-hero">
       <div className="container">

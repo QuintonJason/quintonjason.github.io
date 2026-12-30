@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../../components/PageMeta'
 
 const projectDetails = [
   { label: 'Company', value: 'Kajabi' },
@@ -181,15 +181,9 @@ const DarkModeSection = ({
 
 const KajabiAdminDarkMode = () => (
   <main className="case-study-page">
-    <Helmet
+    <PageMeta
       title="Dark Mode for Kajabi Admin | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'A case study about dark mode as design system infrastructure for Kajabi Admin, including semantic tokens, theme architecture, legacy compatibility, TinyMCE iframe theming, and rollout strategy.',
-        },
-      ]}
+      description="A case study about dark mode as design system infrastructure for Kajabi Admin, including semantic tokens, theme architecture, legacy compatibility, TinyMCE iframe theming, and rollout strategy."
     />
 
     <section className="page-hero">

@@ -1,6 +1,6 @@
 import React from 'react'
 import { graphql, Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 import writing from '../../data/writing.json'
 
@@ -56,15 +56,9 @@ const Writing = ({ data }) => {
 
   return (
     <main className="writing-page">
-      <Helmet
+      <PageMeta
         title="Writing | Quinton Jason"
-        meta={[
-          {
-            name: 'description',
-            content:
-              'Writing by Quinton Jason on design systems, UX development, frontend architecture, accessibility, CSS, AI workflows, and web craft.',
-          },
-        ]}
+        description="Writing by Quinton Jason on design systems, UX development, frontend architecture, accessibility, CSS, AI workflows, and web craft."
       />
       <section className="writing-hero">
         <div className="container">

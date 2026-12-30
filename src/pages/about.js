@@ -1,5 +1,5 @@
 import React from 'react'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const featuredExperiments = [
   {
@@ -42,15 +42,9 @@ const featuredExperiments = [
 
 const About = () => (
   <main className="about-page">
-    <Helmet
+    <PageMeta
       title="About | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'Design systems engineer with 10+ years building frontend interfaces and component libraries.',
-        },
-      ]}
+      description="Design systems engineer with 10+ years building frontend interfaces and component libraries."
     />
     <section className="page-hero">
       <div className="container">

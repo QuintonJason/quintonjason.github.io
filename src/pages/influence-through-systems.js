@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const sections = [
   {
@@ -245,15 +245,9 @@ const tokenLintArtifact = [
 
 const InfluenceThroughSystems = () => (
   <main className="influence-page">
-    <Helmet
+    <PageMeta
       title="Influence Through Systems | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'A portfolio page about design systems leadership through tooling, documentation, linting, migrations, governance, and AI-assisted development workflows.',
-        },
-      ]}
+      description="A portfolio page about design systems leadership through tooling, documentation, linting, migrations, governance, and AI-assisted development workflows."
     />
 
     <section className="page-hero influence-hero">

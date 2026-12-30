@@ -1,5 +1,5 @@
 ---
-title: Joing the Coding Crusade
+title: Join the Coding Crusade
 date: "2016-08-09"
 external_url: https://thinkx.net/blog/3-reasons-why-you-should-build-a-fully-customized-website
 ---

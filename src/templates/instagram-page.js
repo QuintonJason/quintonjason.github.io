@@ -1,6 +1,6 @@
 import React from 'react'
 import { graphql, Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const formatDate = timestamp =>
   new Date(timestamp * 1000).toLocaleDateString('en-US', {
@@ -15,14 +15,9 @@ export default ({ data }) => {
 
   return (
     <main className="container calligraphy-single">
-      <Helmet
-        title={`Calligraphy | Quinton Jason`}
-        meta={[
-          {
-            name: 'description',
-            content: post.caption,
-          },
-        ]}
+      <PageMeta
+        title={`Calligraphy from ${formatDate(post.date)} | Quinton Jason`}
+        description={post.caption}
       />
       <h1 className="hide-text">Calligraphy from {formatDate(post.date)}</h1>
       <Link to="/calligraphy/" className="text-link">

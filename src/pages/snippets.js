@@ -4,7 +4,7 @@ import { Link } from 'gatsby'
 import SnippetList from '../components/SnippetList'
 // import * as logoAnimation from "../lib/logoAnimation";
 
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const Snippets = props => {
   return (
@@ -17,15 +17,9 @@ const Snippets = props => {
         width="410"
         height="410"
   />*/}
-      <Helmet
+      <PageMeta
         title="Snippets | Quinton Jason"
-        meta={[
-          {
-            name: 'description',
-            content:
-              'A small archive of code snippets and front-end experiments by Quinton Jason.',
-          },
-        ]}
+        description="A small archive of code snippets and front-end experiments by Quinton Jason."
       />
       <div className="archive-intro">
         <p className="section-heading__eyebrow">Snippets</p>
