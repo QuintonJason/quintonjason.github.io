@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../../components/PageMeta'
 
 const metrics = [
   { value: '40+', label: 'engineers supported' },
@@ -385,15 +385,9 @@ const ProofArtifact = ({ artifact }) => (
 
 const PineDesignSystemCaseStudy = () => (
   <main className="case-study-page">
-    <Helmet
+    <PageMeta
       title="Pine Design System | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'A case study about Pine Design System architecture, design tokens, accessibility, migration strategy, developer experience, and AI-assisted design system workflows.',
-        },
-      ]}
+      description="A case study about Pine Design System architecture, design tokens, accessibility, migration strategy, developer experience, and AI-assisted design system workflows."
     />
 
     <section className="page-hero">

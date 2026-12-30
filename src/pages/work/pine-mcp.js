@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../../components/PageMeta'
 
 const projectDetails = [
   { label: 'Role', value: 'Senior UX Developer (Design Systems)' },
@@ -253,15 +253,9 @@ const ShortExample = ({ example }) => (
 
 const PineMcpCaseStudy = () => (
   <main className="case-study-page">
-    <Helmet
+    <PageMeta
       title="Pine MCP: Teaching AI to Build With a Design System | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'How I helped turn design-system documentation, component contracts, accessibility guidance, and token rules into structured context for AI-assisted development.',
-        },
-      ]}
+      description="How I helped turn design-system documentation, component contracts, accessibility guidance, and token rules into structured context for AI-assisted development."
     />
 
     <section className="page-hero">

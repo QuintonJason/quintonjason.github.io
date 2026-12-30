@@ -1,5 +1,6 @@
 import React from 'react'
 import { graphql } from 'gatsby'
+import PageMeta from '../components/PageMeta'
 
 class BlogPostTemplate extends React.Component {
   componentDidMount() {
@@ -59,6 +60,10 @@ class BlogPostTemplate extends React.Component {
 
     return (
       <main className="blog_single">
+        <PageMeta
+          title={`${post.frontmatter.title} | Quinton Jason`}
+          description={post.excerpt}
+        />
         <h1>{post.frontmatter.title}</h1>
         <div
           ref={node => {
@@ -77,6 +82,7 @@ export const query = graphql`
   query BlogPostQuery($slug: String!) {
     markdownRemark(fields: { slug: { eq: $slug } }) {
       html
+      excerpt(pruneLength: 160)
       frontmatter {
         title
       }

@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const SUMMARY_FIRST_SENTENCE =
   'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.'
@@ -250,20 +250,10 @@ const ResumeEntry = ({ entry }) => (
 
 const Resume = () => (
   <main className="container resume-page">
-    <Helmet title="Quinton Jason | Senior Design Systems Engineer | Design Engineer">
-      <meta name="description" content={SUMMARY_FIRST_SENTENCE} />
-      <meta
-        property="og:title"
-        content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
-      />
-      <meta property="og:url" content="https://quintonjason.com/resume/" />
-      <meta property="og:description" content={SUMMARY_FIRST_SENTENCE} />
-      <meta
-        name="twitter:title"
-        content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
-      />
-      <link rel="canonical" href="https://quintonjason.com/resume/" />
-    </Helmet>
+    <PageMeta
+      title="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
+      description={SUMMARY_FIRST_SENTENCE}
+    />
 
     <div className="archive-intro">
       <h1>Quinton Jason</h1>

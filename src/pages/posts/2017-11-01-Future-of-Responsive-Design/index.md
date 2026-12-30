@@ -1,5 +1,5 @@
 ---
-title: The Future of Responsve Design
+title: The Future of Responsive Design
 date: "2017-11-01"
 external_url: https://thinkx.net/blog/the-future-of-responsive-design
 ---

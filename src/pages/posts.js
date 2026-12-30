@@ -1,20 +1,14 @@
 import React from 'react'
 import { graphql, Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 import BlogLink from '../components/BlogLink'
 
 export default ({ data }) => {
   return (
     <main className="container archive-page">
-      <Helmet
+      <PageMeta
         title="Writing Archive | Quinton Jason"
-        meta={[
-          {
-            name: 'description',
-            content:
-              'Older writing from Quinton Jason on SVG, responsive design, prototyping, forms, and web craft.',
-          },
-        ]}
+        description="Older writing from Quinton Jason on SVG, responsive design, prototyping, forms, and web craft."
       />
       <div className="archive-intro">
         <p className="section-heading__eyebrow">Archive</p>

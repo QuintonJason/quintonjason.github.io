@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../../components/PageMeta'
 
 const metrics = [
   { value: '3', label: 'product codebases' },
@@ -63,15 +63,9 @@ const integrationScreenshots = [
 
 const QuebertDesignSystemCaseStudy = () => (
   <main className="case-study-page">
-    <Helmet
+    <PageMeta
       title="Quebert Design System | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'An independent design system case study about publishing a token-only CSS package and validating integrations across three product codebases.',
-        },
-      ]}
+      description="An independent design system case study about publishing a token-only CSS package and validating integrations across three product codebases."
     />
 
     <section className="page-hero">

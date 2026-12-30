@@ -3,20 +3,14 @@ import { Link } from 'gatsby'
 
 import IgPostList from '../components/igPostList'
 
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const IgPosts = props => {
   return (
     <main className="container archive-page">
-      <Helmet
+      <PageMeta
         title="Calligraphy | Quinton Jason"
-        meta={[
-          {
-            name: 'description',
-            content:
-              'A creative archive of calligraphy practice from Quinton Jason.',
-          },
-        ]}
+        description="A creative archive of calligraphy practice from Quinton Jason."
       />
       <div className="archive-intro">
         <p className="section-heading__eyebrow">Calligraphy</p>

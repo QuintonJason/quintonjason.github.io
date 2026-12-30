@@ -1,17 +1,11 @@
 import React from 'react'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const Contact = () => (
   <main className="container contact-page">
-    <Helmet
+    <PageMeta
       title="Contact | Quinton Jason"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'Contact Quinton Jason about design systems, frontend architecture, accessibility, teaching, writing, and web work.',
-        },
-      ]}
+      description="Contact Quinton Jason about design systems, frontend architecture, accessibility, teaching, writing, and web work."
     />
     <div className="archive-intro">
       <p className="section-heading__eyebrow">Contact</p>

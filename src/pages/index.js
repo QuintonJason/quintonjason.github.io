@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import Helmet from 'react-helmet'
+import PageMeta from '../components/PageMeta'
 
 const featuredWork = [
   {
@@ -148,15 +148,9 @@ const ActionLink = ({ to, children, className }) =>
 
 const Index = () => (
   <main className="home">
-    <Helmet
+    <PageMeta
       title="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
-      meta={[
-        {
-          name: 'description',
-          content:
-            'Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.',
-        },
-      ]}
+      description="Design systems engineer with 10+ years designing and building frontend interfaces and component libraries."
     />
     <section className="home-hero">
       <div className="container home-hero__inner">
