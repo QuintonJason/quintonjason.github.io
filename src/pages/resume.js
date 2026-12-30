@@ -56,7 +56,7 @@ const experience = [
       "Built the analytics service and dashboard for Expert Agents, Kajabi's AI agents for creators, which creators load about 2,500 times a month; top committer to its AI-native member chat app (citations, floating button); designed and built its theming, which follows each creator's brand settings with member overrides, and built its resource file uploader ahead of launch.",
       'Contributed the most commits (71) to the Clubs engine (657 files), including upload and video resources; shipped behind a feature flag ahead of launch.',
       "Automated Code Connect validation and publishing, so Pine's 23 Figma mappings (about 60% of mappable components) reach Dev Mode on every merge; built the coverage tracker for the rest.",
-      'Build working prototypes on spike branches so product managers and stakeholders can try a concept at a real URL before the full build.',
+      'Build working prototypes with Claude Code on spike branches so product managers and stakeholders can try a concept at a real URL before the full build.',
       'Mentor engineers and interview candidates for Kajabi.',
     ],
     caseStudies: [
@@ -106,7 +106,7 @@ const experience = [
     end: 'Apr 2018',
     endDate: '2018-04',
     bullets: [
-      'Led UX and frontend development for 23 client projects with a two-developer team, from discovery through launch.',
+      'Led UX and frontend development for 23 client projects, including websites and landing pages, with a two-developer team, from discovery through launch.',
     ],
   },
   {
@@ -122,6 +122,7 @@ const experience = [
 const projects = [
   {
     name: 'learn.quintonjason.com',
+    year: '2026',
     description:
       'interactive frontend course site in Astro, TypeScript, HTML, CSS and JavaScript, with examples, projects and lessons; used by 18 students a semester.',
     url: 'https://learn.quintonjason.com',
@@ -132,12 +133,14 @@ const projects = [
   },
   {
     name: 'Transcript Grading',
+    year: '2026',
     description:
       "Next.js 14 and TypeScript app on Node.js, built with Radix UI primitives, Tailwind and SQLite (Drizzle ORM), for an LSU frontend course; grades students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports.",
     url: 'https://github.com/QuintonJason/transcript-grading',
   },
   {
     name: 'Quebert Design System',
+    year: '2026',
     description:
       'token-only CSS package (semantic colors, typography, spacing, dark mode) shared by quintonjason.com, learn.quintonjason.com and Transcript Grading.',
     url: 'https://github.com/QuintonJason/quebert-design-system',
@@ -313,7 +316,8 @@ const Resume = () => (
       <ul>
         {projects.map(project => (
           <li key={project.name}>
-            {project.name}: {project.description}{' '}
+            {project.name}
+            {project.year && ` (${project.year})`}: {project.description}{' '}
             <a
               href={project.url}
               target={project.openInNewTab ? '_blank' : undefined}
