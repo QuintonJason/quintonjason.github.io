@@ -1,0 +1,45 @@
+# Quinton Jason
+
+> Design systems engineer with 10+ years designing and building frontend interfaces and component libraries.
+
+- Headline: Senior Design Systems Engineer | Design Engineer
+- Current role: Senior UX Developer (Design Systems) at Kajabi, since July 2022
+- Also: Adjunct Instructor, Web Design and Frontend Development, at Louisiana State University, since August 2016
+- Location: Baton Rouge, LA
+- Education: Bachelor of Science, Computer Science, McNeese State University
+- Focus: accessible components (WCAG, WAI-ARIA), semantic design tokens, Figma-to-code workflows and tooling that keeps AI coding agents on the design system
+
+## Resume and contact
+
+- [Resume](https://quintonjason.com/resume/): Full experience, skills, projects and education
+- [Resume PDF](https://quintonjason.com/quinton-jason-resume.pdf): The same resume as a download
+- [Contact](https://quintonjason.com/contact/): Email and LinkedIn
+- [LinkedIn](https://www.linkedin.com/in/quintonjason/)
+- [GitHub](https://github.com/QuintonJason/)
+
+## Case studies
+
+- [Pine Design System](https://quintonjason.com/work/pine-design-system/): Kajabi's multi-platform design system: web components, design tokens, accessibility standards, governance, documentation and shared developer workflows
+- [Pine MCP](https://quintonjason.com/work/pine-mcp/): Supplies AI assistants with current Pine component contracts, accessibility rules, semantic tokens and layout guidance
+- [Dark Mode for Kajabi Admin](https://quintonjason.com/work/kajabi-admin-dark-mode/): A theming architecture project across Rails views, React applications, Pine components and legacy surfaces
+- [Quebert Design System](https://quintonjason.com/work/quebert-design-system/): An independent, token-only CSS package shared by three applications
+- [All work](https://quintonjason.com/work/)
+
+## Projects
+
+- [Learn.QuintonJason.com](https://learn.quintonjason.com/): An online learning platform for HTML, CSS, JavaScript, accessibility, responsive design and UX foundations
+- [Transcript Grading](https://github.com/QuintonJason/transcript-grading): A Next.js and TypeScript app that grades students' AI-assisted programming projects on how well they collaborate with AI
+- [Quebert source code](https://github.com/QuintonJason/quebert-design-system)
+
+## Writing
+
+- [Teaching AI Our Design System](https://medium.com/@quintonjasonjr/teaching-ai-our-design-system-d9788fe96c8e): Making a design system queryable and enforceable in AI-assisted product workflows
+- [My Job Is a Claude Skill. Now What.](https://medium.com/@quintonjasonjr/my-job-is-a-claude-skill-now-what-ec00daf0de21): What changes when design system work becomes reusable context for AI-assisted development
+- [The Design System Team Did Real Work. Nobody Could See It.](https://www.designsystemscollective.com/the-design-system-team-did-real-work-nobody-could-see-it-dbf4087394f1): The hidden labor of design systems work
+- [All writing](https://quintonjason.com/writing/)
+
+## Optional
+
+- [About](https://quintonjason.com/about/)
+- [Notes From Building Systems](https://quintonjason.com/principles/)
+- [Influence Through Systems](https://quintonjason.com/influence-through-systems/)

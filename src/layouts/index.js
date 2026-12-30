@@ -25,13 +25,55 @@ const SOCIAL_IMAGE_URL = new URL(socialImage, SITE_URL).href
 const PERSON_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': `${SITE_URL}#person`,
   name: 'Quinton Jason',
   url: SITE_URL,
+  image: SOCIAL_IMAGE_URL,
+  description: SITE_DESCRIPTION,
   jobTitle: 'Senior UX Developer (Design Systems)',
+  worksFor: { '@type': 'Organization', name: 'Kajabi' },
+  affiliation: {
+    '@type': 'CollegeOrUniversity',
+    name: 'Louisiana State University',
+  },
+  alumniOf: {
+    '@type': 'CollegeOrUniversity',
+    name: 'McNeese State University',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Baton Rouge',
+    addressRegion: 'LA',
+    addressCountry: 'US',
+  },
+  // Skills named on the resume page.
+  knowsAbout: [
+    'Design systems',
+    'Web Components',
+    'Design tokens',
+    'Accessibility (WCAG, WAI-ARIA)',
+    'React',
+    'TypeScript',
+    'JavaScript',
+    'HTML',
+    'CSS',
+    'Stencil',
+    'Storybook',
+    'Figma',
+    'Model Context Protocol (MCP)',
+  ],
   sameAs: [
     'https://www.linkedin.com/in/quintonjason/',
     'https://github.com/QuintonJason/',
   ],
+}
+
+/** The page's own address, or null for the 404 page, which shouldn't have one. */
+const getPageUrl = pagePath => {
+  if (/^\/404(\.html|\/)?$/.test(pagePath)) return null
+
+  return new URL(pagePath.endsWith('/') ? pagePath : `${pagePath}/`, SITE_URL)
+    .href
 }
 
 const getStoredTheme = () => {
@@ -149,7 +191,8 @@ class TemplateWrapper extends Component {
   }
 
   render() {
-    const { children } = this.props
+    const { children, pagePath } = this.props
+    const pageUrl = getPageUrl(pagePath)
     const isDarkMode = this.state.theme === DARK_THEME
 
     return (
@@ -172,7 +215,7 @@ class TemplateWrapper extends Component {
             content="Quinton Jason | Senior Design Systems Engineer | Design Engineer"
           />
           <meta property="og:site_name" content="Quinton Jason" />
-          <meta property="og:url" content={SITE_URL} />
+          {pageUrl && <meta property="og:url" content={pageUrl} />}
           <meta property="og:description" content={SITE_DESCRIPTION} />
           <meta property="og:image" content={SOCIAL_IMAGE_URL} />
           <meta property="og:image:alt" content="Portrait of Quinton Jason" />
@@ -187,7 +230,7 @@ class TemplateWrapper extends Component {
             name="twitter:image:alt"
             content="Portrait of Quinton Jason"
           />
-          <link rel="canonical" href={SITE_URL} />
+          {pageUrl && <link rel="canonical" href={pageUrl} />}
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link
             rel="preconnect"
@@ -222,6 +265,7 @@ class TemplateWrapper extends Component {
 
 TemplateWrapper.propTypes = {
   children: PropTypes.node,
+  pagePath: PropTypes.string.isRequired,
 }
 
 export default TemplateWrapper
