@@ -13,7 +13,7 @@ const HeaderWrapper = ({ className, children }) => (
 const HeaderDiv = styled(HeaderWrapper)`
   margin: 0 auto;
   max-width: 1100px;
-  padding: 1.45rem 1.0875rem;
+  padding: 1.5rem 1rem;
   display: grid;
   grid-template-columns: 1fr;
   grid-auto-flow: column;

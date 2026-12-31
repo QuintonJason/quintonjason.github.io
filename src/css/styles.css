@@ -140,13 +140,13 @@ footer {
 .footer-primary p {
   color: var(--qj-color-text);
   font-size: 0.9rem;
-  margin: 0.35rem 0 0;
+  margin: 0.375rem 0 0;
 }
 
 .footer-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem 1rem;
+  gap: 0.625rem 1rem;
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -224,7 +224,7 @@ footer {
   }
 }
 .post-landing-single {
-  margin-bottom: 2.65rem;
+  margin-bottom: 2.75rem;
 }
 .post-landing-single .headline {
   margin-bottom: 0rem;
@@ -270,7 +270,7 @@ h6 {
   color: #222;
   font-weight: bold;
   line-height: 1.7;
-  margin: 1em 0 15px;
+  margin: 1em 0 16px;
   padding: 0;
 }
 @media screen and (max-width: 640px) {
@@ -310,7 +310,7 @@ h4,
 }
 
 p {
-  margin: 15px 0;
+  margin: 16px 0;
 }
 
 a {
@@ -327,8 +327,8 @@ a:hover, a:focus, a:active {
 
 ul,
 ol {
-  margin: 15px 0;
-  padding-left: 30px;
+  margin: 16px 0;
+  padding-left: 32px;
 }
 
 ul {
@@ -420,7 +420,7 @@ textarea {
 }
 
 .wrapper-masthead {
-  margin-bottom: 50px;
+  margin-bottom: 52px;
 }
 
 .masthead {
@@ -437,7 +437,7 @@ textarea {
   float: left;
   width: 70px;
   height: 70px;
-  margin-right: 15px;
+  margin-right: 16px;
 }
 @media screen and (max-width: 640px) {
   .site-avatar {
@@ -468,26 +468,26 @@ textarea {
 }
 
 .site-description {
-  margin: -5px 0 0 0;
+  margin: -6px 0 0 0;
   color: #666;
   font-size: 16px;
 }
 @media screen and (max-width: 640px) {
   .site-description {
-    margin: 3px 0;
+    margin: 4px 0;
   }
 }
 
 nav {
   float: right;
-  margin-top: 23px;
+  margin-top: 24px;
   font-family: "Montserrat", sans-serif;
   font-size: 18px;
 }
 @media screen and (max-width: 640px) {
   nav {
     float: none;
-    margin-top: 9px;
+    margin-top: 10px;
     display: block;
     font-size: 16px;
   }
@@ -610,7 +610,7 @@ footer a:hover [class*=github] {
 }
 
 .wrapper-footer {
-  margin-top: 50px;
+  margin-top: 52px;
   border-top: 1px solid #ddd;
   border-bottom: 1px solid #ddd;
   background-color: #eee;
@@ -628,7 +628,7 @@ footer {
 }
 .social-icons li {
   display: inline-block;
-  padding: 3px 5px 0px;
+  padding: 4px 6px 0px;
 }
 .social-icons li:last-child {
   padding-right: 0;
@@ -811,7 +811,7 @@ footer {
 .home-hero__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  gap: 0.875rem;
   margin-top: 2rem;
 }
 
@@ -894,7 +894,7 @@ footer {
   color: var(--qj-color-text);
   font-size: 0.78rem;
   line-height: 1.35;
-  margin: 0.3rem 0 0;
+  margin: 0.25rem 0 0;
 }
 
 .home-section > .container,
@@ -955,7 +955,7 @@ footer {
   display: grid;
   grid-template-rows: auto auto 1fr;
   min-height: 260px;
-  padding: 1.4rem;
+  padding: 1.5rem;
 }
 
 /* Long names like Learn.QuintonJason.com are one word, so let them break. */
@@ -969,7 +969,7 @@ footer {
   color: var(--qj-color-heading);
   font-size: 1.35rem;
   line-height: 1.2;
-  margin: 0.5rem 0 0.85rem;
+  margin: 0.5rem 0 0.875rem;
 }
 
 .work-card p {
@@ -1132,7 +1132,7 @@ footer {
 
 .experiment-card {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   grid-template-rows: auto auto 1fr auto;
   padding: var(--qj-space-5);
 }
@@ -1170,7 +1170,7 @@ footer {
 .proof-card,
 .writing-card {
   display: block;
-  padding: 1.4rem;
+  padding: 1.5rem;
 }
 
 .proof-card:hover,
@@ -1196,7 +1196,7 @@ footer {
 .writing-row h3 {
   color: var(--qj-color-heading);
   line-height: 1.2;
-  margin: 0.65rem 0 0.75rem;
+  margin: 0.625rem 0 0.75rem;
 }
 
 .proof-card p,
@@ -1259,7 +1259,7 @@ footer {
 .tag-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  gap: 0.5rem;
   list-style: none;
   margin: 1rem 0 0;
   padding-left: 0;
@@ -1272,7 +1272,7 @@ footer {
   font-family: "Montserrat", sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
-  padding: 0.25rem 0.45rem;
+  padding: 0.25rem 0.5rem;
 }
 
 .writing-list {
@@ -1283,7 +1283,7 @@ footer {
   display: grid;
   grid-template-columns: 180px minmax(0, 1fr);
   gap: 1.5rem;
-  padding: 1.35rem 0;
+  padding: 1.25rem 0;
   border-bottom: 1px solid var(--qj-border-subtle);
 }
 
@@ -1322,7 +1322,7 @@ footer {
   color: var(--qj-color-text);
   font-size: 0.9rem;
   line-height: 1.45;
-  margin: 0.45rem 0 0;
+  margin: 0.5rem 0 0;
 }
 
 .work-entry {
@@ -1363,7 +1363,7 @@ footer {
 
 .work-entry__visual span {
   display: block;
-  padding: 0.85rem 0.85rem 0;
+  padding: 0.875rem 0.875rem 0;
 }
 
 .work-entry__visual img {
@@ -1383,7 +1383,7 @@ footer {
 
 .work-entry__visual--diagram ol {
   display: grid;
-  gap: 0.65rem;
+  gap: 0.625rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1410,7 +1410,7 @@ footer {
 
 .mini-change p {
   font-size: 0.95rem;
-  margin-top: 0.35rem;
+  margin-top: 0.375rem;
 }
 
 .capability-list {
@@ -1457,7 +1457,7 @@ footer {
   color: var(--qj-color-accent);
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: 0.375rem;
   font-family: "Montserrat", sans-serif;
   font-size: 0.76rem;
   font-weight: 700;
@@ -1544,7 +1544,7 @@ footer {
 
 .principles-intro {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   max-width: 860px;
 }
 
@@ -1644,7 +1644,7 @@ footer {
   font-size: clamp(1.2rem, 2.5vw, 1.75rem);
   font-weight: 700;
   line-height: 1.1;
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.375rem;
 }
 
 .influence-proof-strip dd {
@@ -1709,7 +1709,7 @@ footer {
   font-weight: 700;
   letter-spacing: 0.04em;
   min-height: 82px;
-  padding: 0.9rem 0.75rem;
+  padding: 0.875rem 0.75rem;
   position: relative;
   text-align: center;
   text-transform: uppercase;
@@ -1777,7 +1777,7 @@ footer {
   color: var(--qj-color-text);
   display: block;
   line-height: 1.45;
-  padding: 0.85rem 1rem;
+  padding: 0.875rem 1rem;
 }
 
 .migration-mapping-table code {
@@ -1812,13 +1812,13 @@ footer {
   color: var(--qj-color-heading);
   font-size: 1rem;
   line-height: 1.2;
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.875rem;
 }
 
 .migration-tool-loop ol {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem 1.2rem;
+  gap: 0.625rem 1.25rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1844,7 +1844,7 @@ footer {
   display: inline-block;
   font-family: Consolas, Monaco, monospace;
   font-size: 0.82rem;
-  padding: 0.35rem 0.5rem;
+  padding: 0.375rem 0.5rem;
 }
 
 .influence-layout {
@@ -1886,7 +1886,7 @@ footer {
 
 .influence-example-card dl {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   margin: 0;
 }
 
@@ -1908,7 +1908,7 @@ footer {
 
 .influence-example-card dl div {
   border-left: 3px solid var(--qj-border-strong);
-  padding-left: 0.85rem;
+  padding-left: 0.875rem;
 }
 
 .influence-example-card dl div:nth-child(3),
@@ -2062,13 +2062,13 @@ footer {
 
 .decision-list {
   display: grid;
-  gap: 0.85rem 1rem;
+  gap: 0.875rem 1rem;
   margin: 0;
 }
 
 .decision-list div {
   border-left: 3px solid var(--qj-border-strong);
-  padding-left: 0.85rem;
+  padding-left: 0.875rem;
 }
 
 .decision-list dt {
@@ -2077,7 +2077,7 @@ footer {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.375rem;
   text-transform: uppercase;
 }
 
@@ -2094,7 +2094,7 @@ footer {
 }
 
 .evidence-section--compact .decision-list {
-  gap: 0.65rem;
+  gap: 0.625rem;
 }
 
 .evidence-figure {
@@ -2131,7 +2131,7 @@ footer {
   color: var(--qj-color-muted);
   font-size: 0.92rem;
   line-height: 1.45;
-  padding: 0.85rem 1rem;
+  padding: 0.875rem 1rem;
 }
 
 .future-evidence {
@@ -2154,7 +2154,7 @@ footer {
 
 .future-evidence dl {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   margin: 0;
 }
 
@@ -2208,7 +2208,7 @@ footer {
   font-weight: 700;
   left: 0.75rem;
   letter-spacing: 0.04em;
-  padding: 0.25rem 0.55rem;
+  padding: 0.25rem 0.5rem;
   position: absolute;
   text-transform: uppercase;
   top: 0.75rem;
@@ -2232,7 +2232,7 @@ footer {
   color: var(--qj-color-muted);
   font-size: 0.92rem;
   line-height: 1.45;
-  padding: 0.85rem 1rem;
+  padding: 0.875rem 1rem;
 }
 
 .evidence-pair figcaption strong {
@@ -2308,7 +2308,7 @@ footer {
   color: var(--qj-color-text);
   font-size: 0.9rem;
   line-height: 1.5;
-  margin: 0.45rem 0 0;
+  margin: 0.5rem 0 0;
 }
 
 .theme-contract-diagram {
@@ -2350,7 +2350,7 @@ footer {
   display: inline-block;
   font-family: Consolas, Monaco, monospace;
   font-size: 0.9rem;
-  padding: 0.85rem 1rem;
+  padding: 0.875rem 1rem;
 }
 
 .theme-contract-diagram ul {
@@ -2383,7 +2383,7 @@ footer {
   color: var(--qj-color-text);
   font-size: 0.9rem;
   line-height: 1.5;
-  margin: 0.45rem 0 0;
+  margin: 0.5rem 0 0;
 }
 
 .evidence-callout,
@@ -2400,7 +2400,7 @@ footer {
   color: var(--qj-color-heading);
   display: block;
   font-family: "Montserrat", sans-serif;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.375rem;
 }
 
 .evidence-callout p,
@@ -2410,7 +2410,7 @@ footer {
 
 .artifact-flow {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   list-style: none;
   margin: 1.5rem 0 0;
   padding: 0;
@@ -2425,7 +2425,7 @@ footer {
   border: 1px solid var(--qj-border);
   border-radius: 8px;
   color: var(--qj-color-text);
-  padding: 1.1rem;
+  padding: 1rem;
   position: relative;
 }
 
@@ -2448,7 +2448,7 @@ footer {
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.5rem;
   text-transform: uppercase;
 }
 
@@ -2456,7 +2456,7 @@ footer {
   color: var(--qj-color-heading);
   font-size: 1.1rem;
   line-height: 1.2;
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.625rem;
 }
 
 .artifact-step p {
@@ -2598,7 +2598,7 @@ footer {
   border-radius: 3px;
   color: var(--qj-color-heading);
   font-size: 0.85rem;
-  padding: 0.35rem 0.5rem;
+  padding: 0.375rem 0.5rem;
 }
 
 .workflow-diagram {
@@ -2655,7 +2655,7 @@ footer {
   font-weight: 700;
   height: 1.75rem;
   justify-content: center;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.875rem;
   width: 1.75rem;
 }
 
@@ -2700,7 +2700,7 @@ footer {
   font-weight: 700;
   height: 1.75rem;
   justify-content: center;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.875rem;
   width: 1.75rem;
 }
 
@@ -2751,7 +2751,7 @@ footer {
   color: var(--qj-color-heading);
   font-size: clamp(1.35rem, 3vw, 1.9rem);
   line-height: 1.15;
-  margin: 0.55rem 0 0.85rem;
+  margin: 0.5rem 0 0.875rem;
 }
 
 .system-workflow-card p {
@@ -2762,7 +2762,7 @@ footer {
 .system-workflow-card__flow {
   align-self: center;
   display: grid;
-  gap: 0.65rem;
+  gap: 0.625rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -2777,7 +2777,7 @@ footer {
   font-family: "Montserrat", sans-serif;
   font-size: 0.86rem;
   font-weight: 700;
-  padding: 0.7rem 0.85rem;
+  padding: 0.75rem 0.875rem;
   position: relative;
 }
 
@@ -2814,7 +2814,7 @@ footer {
   color: var(--qj-color-heading);
   font-size: 1.05rem;
   line-height: 1.2;
-  margin: 0.85rem 0 0.5rem;
+  margin: 0.875rem 0 0.5rem;
 }
 
 .mcp-artifact p {
@@ -2840,7 +2840,7 @@ footer {
 .change-card p {
   font-size: 0.94rem;
   line-height: 1.55;
-  margin: 0.35rem 0 0;
+  margin: 0.375rem 0 0;
 }
 
 .practice-grid {
@@ -2867,7 +2867,7 @@ footer {
 
 .practice-card dl {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.875rem;
   margin: 0;
 }
 
@@ -2904,7 +2904,7 @@ footer {
   color: var(--qj-color-heading);
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
-  padding: 0.85rem 1rem;
+  padding: 0.875rem 1rem;
   position: relative;
 }
 
@@ -2928,7 +2928,7 @@ footer {
 .outcome-list li {
   border-left: 3px solid var(--qj-color-brand);
   line-height: 1.65;
-  padding-left: 0.85rem;
+  padding-left: 0.875rem;
 }
 
 .code-comparison {
@@ -3015,15 +3015,15 @@ footer {
 .mcp-review-shift h3 {
   color: var(--qj-color-heading);
   line-height: 1.2;
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.875rem;
 }
 
 .mcp-docs-comparison ul,
 .mcp-review-shift ol {
   display: grid;
-  gap: 0.65rem;
+  gap: 0.625rem;
   margin: 0;
-  padding-left: 1.15rem;
+  padding-left: 1.25rem;
 }
 
 .mcp-docs-comparison li,
@@ -3107,7 +3107,7 @@ footer {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
   text-transform: uppercase;
 }
 
@@ -3245,9 +3245,9 @@ footer {
   border: 1px solid var(--qj-border);
   border-radius: 6px;
   display: grid;
-  gap: 0.45rem;
+  gap: 0.5rem;
   min-width: 0;
-  padding: 0.85rem;
+  padding: 0.875rem;
 }
 
 .quebert-token-card__swatch {
@@ -3379,7 +3379,7 @@ footer {
   }
   .writing-row {
     grid-template-columns: 1fr;
-    gap: 0.35rem;
+    gap: 0.375rem;
   }
   .work-entry {
     grid-template-columns: 1fr;
@@ -3518,7 +3518,7 @@ footer {
 }
 
 .resume-entry h3 {
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.375rem;
 }
 
 .resume-entry__role {
