@@ -2107,6 +2107,14 @@ footer {
   overflow: hidden;
 }
 
+.evidence-figure:has(a:focus-visible) {
+  outline: 3px solid var(--qj-focus-ring);
+  outline-offset: 2px;
+}
+.evidence-figure:has(a:focus-visible) a:focus-visible {
+  outline: 0;
+}
+
 .evidence-section--media-full .evidence-figure {
   inline-size: 100%;
 }

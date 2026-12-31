@@ -245,6 +245,26 @@ const QuebertDesignSystemCaseStudy = () => (
               brand green is only 2.62:1, so the board marks it as a fail and
               shows the darker green to use instead, at 5.75:1.
             </p>
+            <figure className="evidence-figure">
+              <a
+                href="/images/work/quebert-case-study/figma-color-contrast-board.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the full Figma color and contrast board"
+              >
+                <img
+                  src="/images/work/quebert-case-study/figma-contrast.webp"
+                  alt="Figma contrast board with 11 color pairs in light and dark panels. Every pair passes except inverse text on brand in light mode, at 2.62:1."
+                  width="2160"
+                  height="1508"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                The contrast half of the board. Select it to see the full
+                board, with all 24 colors.
+              </figcaption>
+            </figure>
             <p>
               <a
                 href="https://www.figma.com/design/hrc0tIEniy7pVD5aLDibLJ/Quebert"
