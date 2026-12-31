@@ -214,6 +214,49 @@ const QuebertDesignSystemCaseStudy = () => (
           </section>
 
           <section>
+            <p className="section-heading__eyebrow">Design File</p>
+            <h2>The same tokens in Figma, generated from the code.</h2>
+            <p>
+              I added the Figma file after the CSS package, so the stylesheet
+              stays the source. A script turns it into variable files that
+              Figma can import, and a test fails if those files fall out of
+              date.
+            </p>
+            <ol className="artifact-flow artifact-flow--three">
+              <li className="artifact-step">
+                <span>Source</span>
+                <h3>Quebert tokens</h3>
+                <p>The same stylesheet the three products import.</p>
+              </li>
+              <li className="artifact-step">
+                <span>Export</span>
+                <h3>Generated JSON</h3>
+                <p>Light and dark colors, type, spacing, and radius.</p>
+              </li>
+              <li className="artifact-step">
+                <span>Design</span>
+                <h3>Figma variables</h3>
+                <p>Light and dark are modes, with names that follow the CSS.</p>
+              </li>
+            </ol>
+            <p>
+              The file also shows contrast ratios for 11 color pairs in each
+              theme, including one that fails. In light mode, white text on the
+              brand green is only 2.62:1, so the board marks it as a fail and
+              shows the darker green to use instead, at 5.75:1.
+            </p>
+            <p>
+              <a
+                href="https://www.figma.com/design/hrc0tIEniy7pVD5aLDibLJ/Quebert"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open the Quebert Figma file
+              </a>
+            </p>
+          </section>
+
+          <section>
             <p className="section-heading__eyebrow">Integration</p>
             <h2>Three product codebases, three existing theme contracts.</h2>
             <p>
@@ -298,6 +341,13 @@ const QuebertDesignSystemCaseStudy = () => (
               rel="noopener noreferrer"
             >
               View Quebert on GitHub
+            </a>
+            <a
+              href="https://www.figma.com/design/hrc0tIEniy7pVD5aLDibLJ/Quebert"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Figma file
             </a>
             <a
               href="https://www.npmjs.com/package/quebert-design-system"
