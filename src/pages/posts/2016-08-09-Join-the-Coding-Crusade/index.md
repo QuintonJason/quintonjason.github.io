@@ -1,7 +1,6 @@
 ---
 title: Join the Coding Crusade
 date: "2016-08-09"
-external_url: https://thinkx.net/blog/3-reasons-why-you-should-build-a-fully-customized-website
 ---
 
 Although you may picture a confident and knowledgeable nerd behind a computer screen, there are many challenges programmers face including a constant need to learn and pressure from both our society and the industry itself, not to mention common misconceptions.
