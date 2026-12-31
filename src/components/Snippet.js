@@ -21,7 +21,7 @@ const SnippetDate = styled(P)`
   color: var(--qj-color-muted);
   margin-top: 0;
   ${media.phone`
-			margin-top: .15rem;
+			margin-top: .125rem;
 	`};
 `
 
