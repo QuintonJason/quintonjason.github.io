@@ -1377,6 +1377,16 @@
   overflow: hidden;
 }
 
+// The figure clips its content, so a focus ring on the link inside would be cut off.
+.evidence-figure:has(a:focus-visible) {
+  outline: 3px solid var(--qj-focus-ring);
+  outline-offset: 2px;
+
+  a:focus-visible {
+    outline: 0;
+  }
+}
+
 .evidence-section--media-full .evidence-figure {
   inline-size: 100%;
 }
