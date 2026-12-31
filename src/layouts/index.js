@@ -175,6 +175,11 @@ class TemplateWrapper extends Component {
 
     if (typeof document !== 'undefined') {
       document.documentElement.setAttribute('data-theme', nextTheme)
+      // gatsby-ssr.js sets both of these on <html> before the first paint.
+      document.documentElement.classList.toggle(
+        'theme-dark',
+        nextTheme === DARK_THEME
+      )
       document.body.classList.toggle(
         'theme-dark-body',
         nextTheme === DARK_THEME
