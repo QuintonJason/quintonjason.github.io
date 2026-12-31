@@ -50,12 +50,12 @@ const experience = [
       "Wrote all 11 of Pine's architecture decision records (token packaging, Stencil and Nx monorepo, MCP delivery, dark mode, slots vs. props, CDN and npm distribution) and its versioning and deprecation policy; built a custom lint rule (Stylelint plugin) that flags non-semantic token use.",
       'Enforce Pine adoption through code review, lint rules and Claude skill files in CI: new one-off UI that duplicates a design-system pattern blocks the merge, and legacy drift becomes tracked backlog tickets so product teams keep shipping.',
       "Built Pine's CI quality gates, treating performance as part of accessibility: bundle-size budgets on 9 lazy-loaded CDN and component bundles (loader under 6.5 KB gzipped), Chromatic visual regression tests, public API reports that flag breaking prop changes, and axe checks on all 252 Storybook stories (71 WCAG issues surfaced), backed by VoiceOver testing.",
-      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives AI coding agents data for 54 components and validates their UI against 29 rules; as a daily Claude Code user, also wrote the agent context files, repository instructions and reusable skills for AI review and polish tasks. Its 47-case regression suite (27 known-bad, 20 known-good examples) gates every PR in CI.",
-      'Instrumented Pine MCP, which checks every UI-editing Claude Code agent session in the Kajabi product codebase: about 1,000 automatic validations a week; agents fix the flagged mistake on their next try about 1 time in 3.',
+      "Expanded Pine MCP, a TypeScript Model Context Protocol server that gives AI coding agents data for 54 components and validates their UI against 29 rules; as a daily user of agentic coding tools (Claude Code), also wrote the agent context files, repository instructions and reusable skills for AI review and polish tasks. Its 47-case regression suite (27 known-bad, 20 known-good examples) gates every PR in CI.",
+      'Instrumented Pine MCP, which checks every UI-editing Claude Code agent session in the Kajabi product codebase: about 1,000 automatic validations a week, tracked in Datadog; agents fix the flagged mistake on their next try about 1 time in 3.',
       'Built the simple automation wizard end to end in React and Rails APIs; creators made about 20,000 automations in its first month, about 5,000 a week, with 99% of creates succeeding. Also shipped the email-series wizard.',
       "Built the analytics service and dashboard for Expert Agents, Kajabi's AI agents for creators, which creators load about 2,500 times a month; top committer to its AI-native member chat app (citations, floating button); designed and built its theming, which follows each creator's brand settings with member overrides, and built its resource file uploader ahead of launch.",
       'Contributed the most commits (71) to the Clubs engine (657 files), including upload and video resources; shipped behind a feature flag ahead of launch.',
-      "Automated Code Connect validation and publishing, so Pine's 23 Figma mappings (about 60% of mappable components) reach Dev Mode on every merge; built the coverage tracker for the rest.",
+      "Automated Code Connect validation and publishing in CI/CD, so Pine's 23 Figma mappings (about 60% of mappable components) reach Dev Mode on every merge; built the coverage tracker for the rest.",
       'Build working prototypes with Claude Code on spike branches so product managers and stakeholders can try a concept at a real URL before the full build.',
       'Mentor engineers and interview candidates for Kajabi.',
     ],
@@ -122,7 +122,7 @@ const experience = [
 const projects = [
   {
     name: 'learn.quintonjason.com',
-    year: '2026',
+    year: 'Jun 2026 - Present',
     description:
       'interactive frontend course site in Astro, TypeScript, HTML, CSS and JavaScript, with examples, projects and lessons; used by 18 students a semester.',
     url: 'https://learn.quintonjason.com',
@@ -133,14 +133,14 @@ const projects = [
   },
   {
     name: 'Transcript Grading',
-    year: '2026',
+    year: 'Oct 2026 - Present',
     description:
       "Next.js 14 and TypeScript app on Node.js, built with Radix UI primitives, Tailwind and SQLite (Drizzle ORM), for an LSU frontend course; grades students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports.",
     url: 'https://github.com/QuintonJason/transcript-grading',
   },
   {
     name: 'Quebert Design System',
-    year: '2026',
+    year: 'Dec 2026 - Present',
     description:
       'token-only CSS package (semantic colors, typography, spacing, dark mode) shared by quintonjason.com, learn.quintonjason.com and Transcript Grading.',
     url: 'https://github.com/QuintonJason/quebert-design-system',
