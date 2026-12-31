@@ -9,7 +9,7 @@
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: flex-end;
-	gap: .75rem var(--qj-space-5);
+	gap: var(--qj-space-3) var(--qj-space-5);
 	margin-top: 0;
 }
 .header-nav .header-link{
@@ -31,7 +31,7 @@
 
 @include phone {
 	.header-wrapper{
-		gap: 1rem;
+		gap: var(--qj-space-4);
 	}
 	.header-nav{
 		justify-content: flex-start;

@@ -11,29 +11,6 @@
   font-size: inherit;
 }
 
-.btn {
-  font-family: $opensans;
-  text-decoration: none;
-  background: transparent;
-  position: relative;
-  text-transform: uppercase;
-  padding: 0.7em 3.25em;
-  overflow: hidden;
-  display: inline-block;
-  letter-spacing: 2px;
-  border-radius: 3px;
-  font-size: 90%;
-  transition: all 0.35s ease-out;
-  &:hover,
-  &:focus {
-    background: $green;
-    color: $white;
-  }
-}
-.btn__submit {
-  margin-top: 1em;
-}
-
 /* https://github.com/IanLunn/Hover/blob/master/css/hover.css - Underline From Center */
 .hvr-underline-from-center {
   display: inline-block;
