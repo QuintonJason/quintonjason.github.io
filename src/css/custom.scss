@@ -2805,35 +2805,38 @@
     margin: .65in;
   }
 
-  body,
-  .layout-shell,
-  .layout-main,
-  .resume-page {
-    background: #fff !important;
-    color: $ink !important;
-  }
+  // html:root outranks the dark theme's rules, so paper is always white.
+  html:root {
+    body,
+    .layout-shell,
+    .layout-main,
+    .resume-page {
+      background: #fff;
+      color: $ink;
+    }
 
-  .layout-shell > header,
-  .layout-shell > footer,
-  .layout-shell nav,
-  .theme-toggle,
-  .skip-link,
-  .resume-page__actions {
-    display: none !important;
+    .layout-shell > header,
+    .layout-shell > footer,
+    .layout-shell nav,
+    .theme-toggle,
+    .skip-link,
+    .resume-page__actions {
+      display: none;
+    }
+
+    .resume-page h1,
+    .resume-page h2,
+    .resume-page h3,
+    .resume-page p,
+    .resume-page a {
+      color: $ink;
+    }
   }
 
   .resume-page {
     display: block;
     max-width: none;
     padding: 0;
-  }
-
-  .resume-page h1,
-  .resume-page h2,
-  .resume-page h3,
-  .resume-page p,
-  .resume-page a {
-    color: $ink !important;
   }
 
   .resume-page a {

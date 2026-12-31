@@ -77,6 +77,17 @@
     --qj-space-5: var(--qds-space-5);
     /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
     --qj-focus-ring: var(--qds-color-brand-strong);
+    /* Code blocks look the same in both themes. */
+    --qj-code-text: #f8f8f2;
+    --qj-code-surface: #222222;
+    --qj-code-comment: #98a6b4;
+    --qj-code-tag: #ff5c93;
+    --qj-code-number: #ae81ff;
+    --qj-code-string: #a6e22e;
+    --qj-code-function: #e6db74;
+    --qj-code-keyword: #66d9ef;
+    --qj-code-regex: #fd971f;
+    --qj-code-text-shadow: rgba(0, 0, 0, 0.3);
   }
 
   [data-theme="dark"] {
