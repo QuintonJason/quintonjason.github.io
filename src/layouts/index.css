@@ -94,6 +94,16 @@
     --qj-space-18: 4.5rem;
     --qj-space-20: 5rem;
     --qj-space-22: 5.5rem;
+    /* These grow with the screen, between two steps. */
+    --qj-space-5-to-6: clamp(var(--qj-space-5), 3vw, var(--qj-space-6));
+    --qj-space-5-to-7: clamp(var(--qj-space-5), 3vw, var(--qj-space-7));
+    --qj-space-5-to-8: clamp(var(--qj-space-5), 4vw, var(--qj-space-8));
+    --qj-space-6-to-10: clamp(var(--qj-space-6), 4vw, var(--qj-space-10));
+    --qj-space-6-to-12: clamp(var(--qj-space-6), 4vw, var(--qj-space-12));
+    --qj-space-9-to-16: clamp(var(--qj-space-9), 6vw, var(--qj-space-16));
+    --qj-space-9-to-18: clamp(var(--qj-space-9), 6vw, var(--qj-space-18));
+    --qj-space-12-to-20: clamp(var(--qj-space-12), 7vw, var(--qj-space-20));
+    --qj-space-12-to-22: clamp(var(--qj-space-12), 7vw, var(--qj-space-22));
     /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
     --qj-focus-ring: var(--qds-color-brand-strong);
     /* Code blocks look the same in both themes. */
@@ -311,7 +321,6 @@ body,
   border-radius: 999px;
   cursor: pointer;
   display: inline-flex;
-  gap: 0.1rem;
   height: 30px;
   justify-content: space-between;
   margin-left: var(--qj-space-1-5);
