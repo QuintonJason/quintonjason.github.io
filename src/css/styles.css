@@ -3530,32 +3530,32 @@ footer {
   @page {
     margin: 0.65in;
   }
-  body,
-  .layout-shell,
-  .layout-main,
-  .resume-page {
-    background: #fff !important;
-    color: #17201b !important;
+  html:root body,
+  html:root .layout-shell,
+  html:root .layout-main,
+  html:root .resume-page {
+    background: #fff;
+    color: #17201b;
   }
-  .layout-shell > header,
-  .layout-shell > footer,
-  .layout-shell nav,
-  .theme-toggle,
-  .skip-link,
-  .resume-page__actions {
-    display: none !important;
+  html:root .layout-shell > header,
+  html:root .layout-shell > footer,
+  html:root .layout-shell nav,
+  html:root .theme-toggle,
+  html:root .skip-link,
+  html:root .resume-page__actions {
+    display: none;
+  }
+  html:root .resume-page h1,
+  html:root .resume-page h2,
+  html:root .resume-page h3,
+  html:root .resume-page p,
+  html:root .resume-page a {
+    color: #17201b;
   }
   .resume-page {
     display: block;
     max-width: none;
     padding: 0;
-  }
-  .resume-page h1,
-  .resume-page h2,
-  .resume-page h3,
-  .resume-page p,
-  .resume-page a {
-    color: #17201b !important;
   }
   .resume-page a {
     text-decoration: none;

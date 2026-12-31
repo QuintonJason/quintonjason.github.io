@@ -2,7 +2,6 @@ import React from 'react'
 import { Link } from 'gatsby'
 
 import SnippetList from '../components/SnippetList'
-// import * as logoAnimation from "../lib/logoAnimation";
 
 import PageMeta from '../components/PageMeta'
 

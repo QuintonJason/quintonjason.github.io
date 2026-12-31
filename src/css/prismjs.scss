@@ -8,9 +8,9 @@ http://prismjs.com/download.html?themes=prism-okaidia&languages=css */
 
 code[class*="language-"],
 pre[class*="language-"] {
-	color: #f8f8f2;
+	color: var(--qj-code-text);
 	background: none;
-	text-shadow: 0 1px rgba(0, 0, 0, 0.3);
+	text-shadow: 0 1px var(--qj-code-text-shadow);
 	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
 	text-align: left;
 	white-space: pre;
@@ -39,7 +39,7 @@ pre[class*="language-"] {
 
 :not(pre) > code[class*="language-"],
 pre[class*="language-"] {
-	background: #222;
+	background: var(--qj-code-surface);
 }
 
 /* Inline code */
@@ -53,11 +53,11 @@ pre[class*="language-"] {
 .token.prolog,
 .token.doctype,
 .token.cdata {
-	color: #98a6b4;
+	color: var(--qj-code-comment);
 }
 
 .token.punctuation {
-	color: #f8f8f2;
+	color: var(--qj-code-text);
 }
 
 .namespace {
@@ -69,12 +69,12 @@ pre[class*="language-"] {
 .token.constant,
 .token.symbol,
 .token.deleted {
-	color: #ff5c93;
+	color: var(--qj-code-tag);
 }
 
 .token.boolean,
 .token.number {
-	color: #ae81ff;
+	color: var(--qj-code-number);
 }
 
 .token.selector,
@@ -83,7 +83,7 @@ pre[class*="language-"] {
 .token.char,
 .token.builtin,
 .token.inserted {
-	color: #a6e22e;
+	color: var(--qj-code-string);
 }
 
 .token.operator,
@@ -92,22 +92,22 @@ pre[class*="language-"] {
 .language-css .token.string,
 .style .token.string,
 .token.variable {
-	color: #f8f8f2;
+	color: var(--qj-code-text);
 }
 
 .token.atrule,
 .token.attr-value,
 .token.function {
-	color: #e6db74;
+	color: var(--qj-code-function);
 }
 
 .token.keyword {
-	color: #66d9ef;
+	color: var(--qj-code-keyword);
 }
 
 .token.regex,
 .token.important {
-	color: #fd971f;
+	color: var(--qj-code-regex);
 }
 
 .token.important,
