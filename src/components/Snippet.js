@@ -10,7 +10,7 @@ const P = ({ className, children }) => <p className={className}>{children}</p>
 const SnippetLi = styled(Li)`
   display: flex;
   justify-content: space-between;
-  border-bottom: 1px solid #efefef;
+  border-bottom: 1px solid #eee;
   margin-bottom: 1rem;
   ${media.phone`
 		display: block;

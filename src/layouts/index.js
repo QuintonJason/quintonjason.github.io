@@ -247,7 +247,7 @@ class TemplateWrapper extends Component {
           <link rel="icon" href="/favicon.ico" />
           <meta
             name="theme-color"
-            content={isDarkMode ? '#0f1712' : '#00c200'}
+            content={isDarkMode ? '#08140d' : '#00c200'}
           />
         </Helmet>
         <a className="skip-link" href="#main-content">

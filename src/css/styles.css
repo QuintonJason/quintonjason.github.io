@@ -3527,7 +3527,7 @@ footer {
   .layout-main,
   .resume-page {
     background: #fff !important;
-    color: #111 !important;
+    color: #17201b !important;
   }
   .layout-shell > header,
   .layout-shell > footer,
@@ -3547,7 +3547,7 @@ footer {
   .resume-page h3,
   .resume-page p,
   .resume-page a {
-    color: #111 !important;
+    color: #17201b !important;
   }
   .resume-page a {
     text-decoration: none;

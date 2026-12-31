@@ -2800,7 +2800,7 @@
   .layout-main,
   .resume-page {
     background: #fff !important;
-    color: #111 !important;
+    color: $ink !important;
   }
 
   .layout-shell > header,
@@ -2823,7 +2823,7 @@
   .resume-page h3,
   .resume-page p,
   .resume-page a {
-    color: #111 !important;
+    color: $ink !important;
   }
 
   .resume-page a {
