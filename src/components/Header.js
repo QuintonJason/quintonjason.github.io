@@ -34,10 +34,6 @@ export default class Header extends Component {
             <Link
               to="/"
               aria-label="Quinton Jason home"
-              style={{
-                color: 'white',
-                textDecoration: 'none',
-              }}
             >
               <Logo className="header-logo" />
             </Link>

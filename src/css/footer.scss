@@ -6,9 +6,9 @@ footer{
 .footer-primary{
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) auto;
-	gap: 2rem;
+	gap: var(--qj-space-8);
 	align-items: start;
-	margin-bottom: 1.5rem;
+	margin-bottom: var(--qj-space-6);
 }
 
 .footer-primary strong{
@@ -19,13 +19,13 @@ footer{
 .footer-primary p{
 	color: var(--qj-color-text);
 	font-size: .9rem;
-	margin: .375rem 0 0;
+	margin: var(--qj-space-1-5) 0 0;
 }
 
 .footer-nav{
 	display: flex;
 	flex-wrap: wrap;
-	gap: .625rem 1rem;
+	gap: var(--qj-space-2-5) var(--qj-space-4);
 	font-size: .82rem;
 	font-weight: 700;
 	letter-spacing: .02em;
@@ -46,7 +46,7 @@ footer{
 	align-items: center;
 	border-top: 1px solid var(--qj-border);
 	display: grid;
-	gap: .75rem;
+	gap: var(--qj-space-3);
 	grid-template-columns: repeat(auto-fit, minmax(52px, 72px));
 	justify-content: center;
 	list-style: none;
