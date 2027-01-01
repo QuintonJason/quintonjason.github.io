@@ -415,7 +415,7 @@ nav a {
   margin-left: var(--qj-space-5);
   color: #333;
   text-align: right;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 1px;
 }
 @media screen and (max-width: 640px) {

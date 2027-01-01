@@ -1,7 +1,8 @@
 /*
- * The font files for Quebert's --qds-font-sans. Named "Inter" to match that
- * list, which is why this doesn't import the package's own CSS: it calls the
- * font "Inter Variable". src/layouts/index.js preloads the upright file.
+ * The site's font files. Named "Inter" and "Montserrat" to match Quebert's font
+ * lists, which is why this doesn't import the packages' own CSS: they call the
+ * fonts "Inter Variable" and "Montserrat Variable". src/layouts/index.js
+ * preloads the two upright files.
  * The files cover basic Latin only; other characters use a fallback font.
  */
 @font-face {
@@ -18,4 +19,12 @@
   font-weight: 100 900;
   font-display: swap;
   src: url("~@fontsource-variable/inter/files/inter-latin-wght-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("~@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2") format("woff2");
 }

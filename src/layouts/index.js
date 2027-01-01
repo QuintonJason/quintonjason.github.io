@@ -12,6 +12,7 @@ import GithubIcon from '../images/Github'
 import LinkedInIcon from '../images/LinkedIn'
 
 import interFont from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'
+import montserratFont from '@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2'
 
 import '../css/fonts.css'
 import '../css/prismjs.css'
@@ -246,15 +247,12 @@ class TemplateWrapper extends Component {
             type="font/woff2"
             crossOrigin="anonymous"
           />
-          <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link
-            rel="preconnect"
-            href="https://fonts.gstatic.com"
+            rel="preload"
+            href={montserratFont}
+            as="font"
+            type="font/woff2"
             crossOrigin="anonymous"
-          />
-          <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
-            rel="stylesheet"
           />
           <link rel="apple-touch-icon" sizes="180x180" href={faviconApple} />
           <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
