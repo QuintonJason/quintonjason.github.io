@@ -93,12 +93,22 @@
   padding: var(--qj-space-3) var(--qj-space-4);
   text-decoration: none;
   text-transform: uppercase;
+  transition: transform var(--qj-duration-fast) var(--qj-easing-standard);
 }
 
 .button:hover,
 .button:focus,
 .button:active {
   text-decoration: none;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(1px);
+  transition-duration: var(--qj-duration-instant);
 }
 
 .button--primary {
@@ -438,6 +448,16 @@
 .writing-card {
   display: block;
   padding: var(--qj-space-6);
+}
+
+/* The whole card is a link. This is translate because the scroll reveal
+   already animates transform. */
+.proof-card {
+  transition: translate var(--qj-duration-fast) var(--qj-easing-standard);
+}
+
+.proof-card:hover {
+  translate: 0 -2px;
 }
 
 .proof-card:hover,
@@ -2435,6 +2455,10 @@
   grid-template-columns: minmax(0, 1fr);
   gap: var(--qj-space-4);
   margin-top: var(--qj-space-5);
+}
+
+.mcp-more-examples[open] .mcp-short-example-grid {
+  animation: qj-enter var(--qj-duration-base) var(--qj-easing-enter);
 }
 
 .mcp-short-example {

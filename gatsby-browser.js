@@ -1,39 +1,13 @@
 import React from "react";
 import Layout from "./src/layouts";
+import {
+  finishPageChange,
+  startPageTransitions
+} from "./src/utils/pageTransitions";
 
-const VIEW_TRANSITION_TIMEOUT = 450;
+export const onInitialClientRender = startPageTransitions;
 
-const prefersReducedMotion = () =>
-  window.matchMedia &&
-  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-export const onInitialClientRender = () => {
-  if (
-    typeof document === "undefined" ||
-    typeof document.startViewTransition !== "function" ||
-    prefersReducedMotion() ||
-    typeof window.___navigateTo !== "function"
-  ) {
-    return;
-  }
-
-  const navigateTo = window.___navigateTo;
-
-  window.___navigateTo = pathname => {
-    if (!pathname || pathname === window.location.pathname) {
-      navigateTo(pathname);
-      return;
-    }
-
-    document.startViewTransition(
-      () =>
-        new Promise(resolve => {
-          navigateTo(pathname);
-          window.setTimeout(resolve, VIEW_TRANSITION_TIMEOUT);
-        })
-    );
-  };
-};
+export const onRouteUpdate = finishPageChange;
 
 export const wrapPageElement = ({ element, props }) => {
   // On a missing page the address bar shows the bad URL, so ask Gatsby which
