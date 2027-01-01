@@ -29,6 +29,7 @@ const featuredProjectTitles = [
   'Pine Design System',
   'Pine MCP',
   'Quebert Design System',
+  'Transcript Grading',
   'Learn.QuintonJason.com',
   'Dark Mode for Kajabi Admin',
 ]
@@ -50,6 +51,11 @@ const projectVisuals = {
     type: 'diagram',
     eyebrow: 'Shared token foundation',
     steps: ['Token package', 'Theme aliases', '3 applications'],
+  },
+  'Transcript Grading': {
+    type: 'diagram',
+    eyebrow: 'Teacher grades first',
+    steps: ['See evidence', 'Set a grade', 'Compare suggestion'],
   },
   'Learn.QuintonJason.com': {
     type: 'image',
@@ -117,7 +123,9 @@ const WorkEntry = ({ item, featured = false }) => (
             ? 'quebert-design-system'
             : item.title === 'Learn.QuintonJason.com'
               ? 'learn-quintonjason'
-              : undefined
+              : item.title === 'Transcript Grading'
+                ? 'transcript-grading'
+                : undefined
     }
   >
     <div className="work-entry__meta">

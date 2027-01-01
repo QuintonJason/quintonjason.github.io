@@ -1797,6 +1797,14 @@ footer {
   order: -1;
 }
 
+.evidence-section--panel {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 25rem);
+}
+
+.evidence-section--panel .evidence-figure {
+  max-width: 25rem;
+}
+
 .evidence-section--media-full {
   align-items: start;
   grid-template-columns: minmax(0, 1fr);
@@ -1832,6 +1840,10 @@ footer {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--qj-space-4);
+}
+
+.evidence-section__content--prose {
+  display: block;
 }
 
 .evidence-section__lead {
@@ -1877,6 +1889,32 @@ footer {
 
 .evidence-section--compact .decision-list {
   gap: var(--qj-space-2-5);
+}
+
+.evidence-table {
+  border-collapse: collapse;
+  color: var(--qj-color-text);
+  inline-size: 100%;
+}
+
+.evidence-table caption {
+  caption-side: bottom;
+  color: var(--qj-color-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  padding-top: var(--qj-space-3);
+  text-align: left;
+}
+
+.evidence-table th,
+.evidence-table td {
+  border-bottom: 1px solid var(--qj-border);
+  padding: var(--qj-space-3) var(--qj-space-3) var(--qj-space-3) 0;
+  text-align: left;
+}
+
+.evidence-table th {
+  color: var(--qj-color-heading);
 }
 
 .evidence-figure {
@@ -3157,6 +3195,7 @@ footer {
   .workflow-diagram,
   .evidence-section--media-full .decision-list,
   .evidence-section,
+  .evidence-section--panel,
   .evidence-section--diagram,
   .evidence-section--outcomes {
     grid-template-columns: minmax(0, 1fr);

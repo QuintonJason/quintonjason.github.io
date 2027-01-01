@@ -75,6 +75,31 @@
     ]
   },
   {
+    "title": "Transcript Grading",
+    "summary": "A local app for grading how well students work with AI. It shows evidence from their conversations and code, and keeps its suggested score hidden until the teacher has graded.",
+    "role": "Product direction, UX decisions, and code review",
+    "status": "Working app for my LSU course",
+    "links": [
+      {
+        "label": "Read Transcript Grading case study",
+        "url": "/work/transcript-grading/"
+      },
+      {
+        "label": "View GitHub repository",
+        "url": "https://github.com/QuintonJason/transcript-grading"
+      }
+    ],
+    "topics": [
+      "Teaching",
+      "AI-Assisted Development",
+      "Product Design",
+      "UX",
+      "Accessibility",
+      "Next.js",
+      "TypeScript"
+    ]
+  },
+  {
     "title": "Learn.QuintonJason.com",
     "summary": "An online learning platform built from my web design curriculum to help students learn HTML, CSS, JavaScript, accessibility, responsive design, UX foundations, and modern frontend workflows. The project demonstrates educational UX, frontend architecture, technical communication, curriculum design, information architecture, and the ability to make complex technical concepts teachable.",
     "role": "Instructor / Frontend Architect",
