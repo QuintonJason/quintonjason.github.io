@@ -22,8 +22,8 @@
   color: var(--qj-color-eyebrow);
   font-family: $mont;
   font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin: 0 0 var(--qj-space-3);
   text-transform: uppercase;
 }
@@ -70,7 +70,7 @@
 .home-hero__bio {
   color: var(--qj-color-text);
   font-size: 1.25rem;
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   max-width: 700px;
   margin: var(--qj-space-6) 0 0;
 }
@@ -88,7 +88,7 @@
   display: inline-block;
   font-family: $mont;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   padding: var(--qj-space-3) var(--qj-space-4);
   text-decoration: none;
@@ -153,7 +153,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.1;
 }
 
@@ -189,7 +189,7 @@
 .home-note h2 {
   color: var(--qj-color-heading);
   font-size: 2rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0;
 }
 
@@ -235,7 +235,7 @@
 .work-card h3 {
   color: var(--qj-color-heading);
   font-size: 1.35rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: var(--qj-space-2) 0 var(--qj-space-3-5);
 }
 
@@ -271,7 +271,7 @@
   color: var(--qj-color-link);
   font-family: $mont;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   text-transform: uppercase;
 }
@@ -311,7 +311,7 @@
 .archive-intro p {
   color: var(--qj-color-text);
   font-size: 1.1rem;
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   max-width: 720px;
 }
 
@@ -370,7 +370,7 @@
 
 .calligraphy-single figcaption {
   color: var(--qj-color-text);
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   margin-top: var(--qj-space-4);
 }
 
@@ -379,8 +379,8 @@
   display: block;
   font-family: $mont;
   font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .06em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wider);
   text-transform: uppercase;
 }
 
@@ -408,15 +408,15 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .06em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wider);
   text-transform: uppercase;
 }
 
 .experiment-card h3 {
   color: var(--qj-color-heading);
   font-size: 1.15rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0;
 }
 
@@ -429,7 +429,7 @@
   color: var(--qj-color-link);
   font-family: $mont;
   font-size: .82rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   text-transform: uppercase;
 }
@@ -453,8 +453,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .06em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wider);
   text-transform: uppercase;
 }
 
@@ -462,7 +462,7 @@
 .writing-card h2,
 .writing-row h3 {
   color: var(--qj-color-heading);
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: var(--qj-space-2-5) 0 var(--qj-space-3);
 }
 
@@ -490,7 +490,7 @@
 .writing-hero p:not(.section-heading__eyebrow) {
   color: var(--qj-color-text);
   font-size: 1.15rem;
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   max-width: 680px;
 }
 
@@ -538,7 +538,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   padding: var(--qj-space-1) var(--qj-space-2);
 }
 
@@ -580,7 +580,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: 1.45rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.15;
   margin: 0;
 }
@@ -623,8 +623,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   text-transform: uppercase;
 }
 
@@ -664,7 +664,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: .88rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   padding: var(--qj-space-3);
 }
 
@@ -730,8 +730,8 @@
   gap: var(--qj-space-1-5);
   font-family: $mont;
   font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .06em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wider);
   text-transform: uppercase;
 }
 
@@ -741,7 +741,7 @@
   gap: var(--qj-space-2) var(--qj-space-4);
   font-family: $mont;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   margin-top: var(--qj-space-4);
   text-transform: uppercase;
@@ -787,7 +787,7 @@
 .work-principles-callout p,
 .principles-intro p {
   color: var(--qj-color-text);
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   margin: 0;
 }
 
@@ -796,7 +796,7 @@
   color: var(--qj-color-link);
   font-family: $mont;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   text-transform: uppercase;
 }
@@ -845,7 +845,7 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: 1.35rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1;
 }
 
@@ -887,7 +887,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: clamp(1.05rem, 2vw, 1.25rem);
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.45;
   margin: 0;
   max-width: 760px;
@@ -912,7 +912,7 @@
   color: var(--qj-color-link);
   font-family: $mont;
   font-size: clamp(1.2rem, 2.5vw, 1.75rem);
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.1;
   margin: 0 0 var(--qj-space-1-5);
 }
@@ -933,7 +933,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: .78rem;
-  letter-spacing: .04em;
+  letter-spacing: var(--qj-letter-spacing-wide);
   text-transform: uppercase;
 }
 
@@ -976,8 +976,8 @@
   color: var(--qj-color-heading-dark);
   font-family: $mont;
   font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .04em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wide);
   min-height: 82px;
   padding: var(--qj-space-3-5) var(--qj-space-3);
   position: relative;
@@ -990,7 +990,7 @@
   color: var(--qj-color-link);
   content: "↓";
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   position: absolute;
   right: calc(var(--qj-space-3) / -2 - 1px);
   top: 50%;
@@ -1023,7 +1023,7 @@
 
 .influence-artifact__intro p:last-child {
   color: var(--qj-color-text);
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   margin-bottom: 0;
 }
 
@@ -1066,8 +1066,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   text-transform: uppercase;
 }
 
@@ -1082,7 +1082,7 @@
 .migration-tool-loop h3 {
   color: var(--qj-color-heading);
   font-size: 1rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-3-5);
 }
 
@@ -1102,7 +1102,7 @@
 .migration-tool-loop li:not(:last-child)::after {
   color: var(--qj-color-link);
   content: "→";
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   position: absolute;
   right: calc(var(--qj-space-5) / -2);
   transform: translateX(50%);
@@ -1152,7 +1152,7 @@
 .influence-example-card h3 {
   color: var(--qj-color-heading);
   font-size: 1.35rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-4);
 }
 
@@ -1166,15 +1166,15 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .7rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin-bottom: var(--qj-space-1);
   text-transform: uppercase;
 }
 
 .influence-example-card dd {
   font-size: .94rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: 0;
 }
 
@@ -1215,8 +1215,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .76rem;
-  font-weight: 700;
-  letter-spacing: .06em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-wider);
   text-transform: uppercase;
 }
 
@@ -1327,7 +1327,7 @@
 .evidence-section__lead {
   color: var(--qj-color-text);
   font-size: 1.05rem;
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   margin: 0;
   max-width: 760px;
 }
@@ -1347,8 +1347,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin-bottom: var(--qj-space-1-5);
   text-transform: uppercase;
 }
@@ -1356,7 +1356,7 @@
 .decision-list dd {
   color: var(--qj-color-text);
   font-size: .94rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: 0;
 }
 
@@ -1422,7 +1422,7 @@
 .future-evidence h3 {
   color: var(--qj-color-heading);
   font-size: 1.15rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-4);
 }
 
@@ -1436,8 +1436,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .7rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   text-transform: uppercase;
 }
 
@@ -1479,9 +1479,9 @@
   color: var(--qj-color-surface);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   left: var(--qj-space-3);
-  letter-spacing: .04em;
+  letter-spacing: var(--qj-letter-spacing-wide);
   padding: var(--qj-space-1) var(--qj-space-2);
   position: absolute;
   text-transform: uppercase;
@@ -1564,7 +1564,7 @@
   display: inline-flex;
   font-family: $mont;
   font-size: .75rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   height: 1.65rem;
   justify-content: center;
   margin-bottom: var(--qj-space-3);
@@ -1575,7 +1575,7 @@
   color: var(--qj-color-heading);
   display: block;
   font-family: $mont;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
 }
 
 .rollout-diagram p {
@@ -1650,7 +1650,7 @@
   color: var(--qj-color-heading);
   display: block;
   font-family: $mont;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
 }
 
 .theme-contract-diagram p {
@@ -1707,7 +1707,7 @@
   color: var(--qj-color-link);
   content: "→";
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   position: absolute;
   right: calc(var(--qj-space-3-5) / -2 - 1px);
   top: 50%;
@@ -1720,8 +1720,8 @@
   display: block;
   font-family: $mont;
   font-size: .68rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin-bottom: var(--qj-space-2);
   text-transform: uppercase;
 }
@@ -1729,13 +1729,13 @@
 .artifact-step h3 {
   color: var(--qj-color-heading);
   font-size: 1.1rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-2-5);
 }
 
 .artifact-step p {
   font-size: .92rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: 0;
 }
 
@@ -1760,7 +1760,7 @@
   display: flex;
   font-family: $mont;
   font-size: .82rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   justify-content: center;
   min-height: 4rem;
   padding: var(--qj-space-3);
@@ -1853,8 +1853,8 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: clamp(1.35rem, 3vw, 2rem);
-  font-weight: 700;
-  line-height: 1.2;
+  font-weight: var(--qj-font-weight-bold);
+  line-height: var(--qj-line-height-tight);
   margin: 0;
 }
 
@@ -1907,14 +1907,14 @@
   color: var(--qj-color-heading);
   display: block;
   font-family: $mont;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0;
 }
 
 .system-diagram p,
 .proof-panel p {
   font-size: .9rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: var(--qj-space-2) 0 0;
 }
 
@@ -1926,7 +1926,7 @@
   display: inline-flex;
   font-family: $mont;
   font-size: .78rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   height: 1.75rem;
   justify-content: center;
   margin-bottom: var(--qj-space-3-5);
@@ -1971,7 +1971,7 @@
   display: inline-flex;
   font-family: $mont;
   font-size: .78rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   height: 1.75rem;
   justify-content: center;
   margin-bottom: var(--qj-space-3-5);
@@ -1982,12 +1982,12 @@
   color: var(--qj-color-heading);
   display: block;
   font-family: $mont;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
 }
 
 .workflow-diagram p {
   font-size: .9rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: var(--qj-space-2) 0 0;
 }
 
@@ -2016,8 +2016,8 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   text-transform: uppercase;
 }
 
@@ -2029,7 +2029,7 @@
 }
 
 .system-workflow-card p {
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   margin: 0;
 }
 
@@ -2050,7 +2050,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: .86rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   padding: var(--qj-space-3) var(--qj-space-3-5);
   position: relative;
 }
@@ -2088,13 +2088,13 @@
 .mcp-artifact h3 {
   color: var(--qj-color-heading);
   font-size: 1.05rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: var(--qj-space-3-5) 0 var(--qj-space-2);
 }
 
 .mcp-artifact p {
   font-size: .92rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: 0;
 }
 
@@ -2114,7 +2114,7 @@
 
 .change-card p {
   font-size: .94rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: var(--qj-space-1-5) 0 0;
 }
 
@@ -2136,7 +2136,7 @@
 .practice-card h3 {
   color: var(--qj-color-heading);
   font-size: 1.25rem;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-4);
 }
 
@@ -2150,15 +2150,15 @@
   color: var(--qj-color-accent);
   font-family: $mont;
   font-size: .7rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin-bottom: var(--qj-space-1);
   text-transform: uppercase;
 }
 
 .practice-card dd {
   font-size: .92rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: 0;
 }
 
@@ -2178,7 +2178,7 @@
   border-radius: 6px;
   color: var(--qj-color-heading);
   font-family: $mont;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   padding: var(--qj-space-3-5) var(--qj-space-4);
   position: relative;
 }
@@ -2203,7 +2203,7 @@
 
 .outcome-list li {
   border-left: 3px solid var(--qj-color-brand);
-  line-height: 1.65;
+  line-height: var(--qj-line-height-relaxed);
   padding-left: var(--qj-space-3-5);
 }
 
@@ -2223,7 +2223,7 @@
 
 .code-card h3 {
   color: var(--qj-color-heading);
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-3);
 }
 
@@ -2236,7 +2236,7 @@
   border-radius: 4px;
   color: $white;
   font-size: .86rem;
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
   margin: var(--qj-space-4) 0 0;
   overflow-x: auto;
   padding: var(--qj-space-4);
@@ -2254,7 +2254,7 @@
   color: var(--qj-color-heading-dark);
   font-family: $mont;
   font-size: clamp(1.6rem, 4vw, 2.7rem);
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.12;
   margin: 0;
 }
@@ -2290,7 +2290,7 @@
 .mcp-short-example h4,
 .mcp-review-shift h3 {
   color: var(--qj-color-heading);
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0 0 var(--qj-space-3-5);
 }
 
@@ -2305,7 +2305,7 @@
 .mcp-docs-comparison li,
 .mcp-review-shift li {
   color: var(--qj-color-text);
-  line-height: 1.55;
+  line-height: var(--qj-line-height-normal);
 }
 
 .mcp-flow-diagram {
@@ -2343,7 +2343,7 @@
   color: var(--qj-color-heading);
   font-family: $mont;
   font-size: .86rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   line-height: 1.25;
   padding: var(--qj-space-4) var(--qj-space-9) var(--qj-space-4) var(--qj-space-4);
   position: relative;
@@ -2381,8 +2381,8 @@
   display: block;
   font-family: $mont;
   font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: var(--qj-font-weight-bold);
+  letter-spacing: var(--qj-letter-spacing-widest);
   margin-bottom: var(--qj-space-2);
   text-transform: uppercase;
 }
@@ -2403,7 +2403,7 @@
 .code-card h5 {
   color: var(--qj-color-heading);
   font-family: $mont;
-  line-height: 1.2;
+  line-height: var(--qj-line-height-tight);
   margin: 0;
 }
 
@@ -2427,7 +2427,7 @@
   cursor: pointer;
   font-family: $mont;
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
 }
 
 .mcp-short-example-grid {
@@ -2471,7 +2471,7 @@
   gap: var(--qj-space-3) var(--qj-space-4);
   font-family: $mont;
   font-size: .85rem;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   letter-spacing: .02em;
   text-transform: uppercase;
 }
@@ -2571,7 +2571,7 @@
   color: $white;
   cursor: pointer;
   font-family: $mont;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   padding: var(--qj-space-3) var(--qj-space-4);
 }
 
@@ -2800,7 +2800,7 @@
 }
 
 .resume-entry__role {
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   margin-bottom: var(--qj-space-3);
 }
 

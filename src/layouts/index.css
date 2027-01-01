@@ -14,7 +14,7 @@
   background: var(--qj-color-brand-fill);
   color: #fff;
   font-family: Montserrat, sans-serif;
-  font-weight: 700;
+  font-weight: var(--qj-font-weight-bold);
   left: var(--qj-space-4);
   padding: var(--qj-space-2-5) var(--qj-space-3-5);
   position: fixed;
@@ -40,8 +40,8 @@
     --qj-color-brand-active-strong: #8be691;
     --qj-color-brand-tint: var(--qds-color-brand-tint);
     /* Green behind white text. --qj-color-brand is too light for it (2.62:1). */
-    --qj-color-brand-fill: var(--qds-color-brand-strong);
-    --qj-color-brand-fill-hover: color-mix(in srgb, var(--qds-color-brand-strong), black 22%);
+    --qj-color-brand-fill: var(--qds-color-brand-fill);
+    --qj-color-brand-fill-hover: var(--qds-color-brand-fill-hover);
     --qj-color-on-brand-fill: #fff;
     --qj-color-ink: var(--qds-color-ink);
     --qj-color-bg: var(--qds-color-surface);
@@ -78,23 +78,23 @@
     --qj-shadow-subtle: none;
     /* Spacing steps: the number is the size in rem times 4, as in Quebert. */
     --qj-space-1: var(--qds-space-1);
-    --qj-space-1-5: 0.375rem;
+    --qj-space-1-5: var(--qds-space-1-5);
     --qj-space-2: var(--qds-space-2);
-    --qj-space-2-5: 0.625rem;
+    --qj-space-2-5: var(--qds-space-2-5);
     --qj-space-3: var(--qds-space-3);
-    --qj-space-3-5: 0.875rem;
+    --qj-space-3-5: var(--qds-space-3-5);
     --qj-space-4: var(--qds-space-4);
     --qj-space-5: var(--qds-space-5);
     --qj-space-6: var(--qds-space-6);
-    --qj-space-7: 1.75rem;
+    --qj-space-7: var(--qds-space-7);
     --qj-space-8: var(--qds-space-8);
     --qj-space-9: 2.25rem;
-    --qj-space-10: 2.5rem;
+    --qj-space-10: var(--qds-space-10);
     --qj-space-11: 2.75rem;
     --qj-space-12: var(--qds-space-12);
     --qj-space-16: var(--qds-space-16);
     --qj-space-18: 4.5rem;
-    --qj-space-20: 5rem;
+    --qj-space-20: var(--qds-space-20);
     --qj-space-22: 5.5rem;
     /* These grow with the screen, between two steps. */
     --qj-space-5-to-6: clamp(var(--qj-space-5), 3vw, var(--qj-space-6));
@@ -106,8 +106,15 @@
     --qj-space-9-to-18: clamp(var(--qj-space-9), 6vw, var(--qj-space-18));
     --qj-space-12-to-20: clamp(var(--qj-space-12), 7vw, var(--qj-space-20));
     --qj-space-12-to-22: clamp(var(--qj-space-12), 7vw, var(--qj-space-22));
-    /* Solid, because Quebert's focus ring is too faint to see (needs 3:1). */
-    --qj-focus-ring: var(--qds-color-brand-strong);
+    --qj-focus-ring: var(--qds-color-focus-ring);
+    --qj-font-weight-regular: var(--qds-font-weight-regular);
+    --qj-font-weight-bold: var(--qds-font-weight-bold);
+    --qj-line-height-tight: var(--qds-line-height-tight);
+    --qj-line-height-normal: var(--qds-line-height-normal);
+    --qj-line-height-relaxed: var(--qds-line-height-relaxed);
+    --qj-letter-spacing-wide: var(--qds-letter-spacing-wide);
+    --qj-letter-spacing-wider: var(--qds-letter-spacing-wider);
+    --qj-letter-spacing-widest: var(--qds-letter-spacing-widest);
     /* Code blocks look the same in both themes. */
     --qj-code-text: #f8f8f2;
     --qj-code-surface: #222222;

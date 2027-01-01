@@ -27,7 +27,7 @@ footer{
 	flex-wrap: wrap;
 	gap: var(--qj-space-2-5) var(--qj-space-4);
 	font-size: .82rem;
-	font-weight: 700;
+	font-weight: var(--qj-font-weight-bold);
 	letter-spacing: .02em;
 	margin-top: 0;
 	text-transform: uppercase;
