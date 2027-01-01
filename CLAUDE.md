@@ -53,4 +53,5 @@ The resume page and the PDF are separate, so a change to one usually means updat
 - `check:contrast` can't see text over images or gradients, or text that appears after a click. Check those by eye.
 - Dark mode has two parts: `data-theme="dark"` on `<html>` switches the variables, and `.theme-dark` rules in `index.css` adjust individual components. A new color needs to work in both themes.
 - Some rules in `index.css` are inside `@layer`. Any normal rule outside a layer beats them, whatever the selector, including everything in `styles.css`. If a layered rule has no effect, look there first.
+- Body text is Inter and headings are Montserrat, both self-hosted: `src/css/fonts.css` loads them and `src/layouts/index.js` preloads them. The files cover basic Latin only; other characters use a fallback font.
 - A few older components use styled-components. Use the stylesheets for new work.

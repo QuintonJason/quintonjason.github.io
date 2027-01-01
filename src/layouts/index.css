@@ -1,7 +1,9 @@
 @import "quebert-design-system/tokens.css";
 
 .blog_single {
-  max-width: 800px;
+  max-width: 832px;
+  padding-left: var(--qj-space-4);
+  padding-right: var(--qj-space-4);
   margin-left: auto;
   margin-right: auto;
 }
