@@ -202,7 +202,7 @@ nav {
     margin-left: var(--qj-space-5);
     color: $darkGray;
     text-align: right;
-    font-weight: 400;
+    font-weight: var(--qj-font-weight-regular);
     letter-spacing: 1px;
 
     @include mobile {
