@@ -226,14 +226,15 @@ html {
 
 body {
   background: #fff;
-  font: 18px/1.4 "Open Sans", sans-serif;
+  font: 18px/1.4 var(--qds-font-sans);
   color: #333;
+  margin: 0;
 }
 
 .container {
   margin: 0 auto;
-  max-width: 1100px;
-  padding: 0 var(--qj-space-2-5);
+  max-width: 1112px;
+  padding: 0 var(--qj-space-4);
   width: 100%;
 }
 
@@ -850,7 +851,7 @@ footer {
 }
 
 .calligraphy-single {
-  max-width: 860px;
+  max-width: 872px;
 }
 
 .calligraphy-single .text-link {
@@ -3265,7 +3266,7 @@ footer {
   }
 }
 .resume-page {
-  max-width: 800px;
+  max-width: 812px;
   padding-bottom: var(--qj-space-16);
   padding-top: var(--qj-space-16);
 }

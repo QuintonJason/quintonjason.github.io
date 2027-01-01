@@ -1,0 +1,21 @@
+/*
+ * The font files for Quebert's --qds-font-sans. Named "Inter" to match that
+ * list, which is why this doesn't import the package's own CSS: it calls the
+ * font "Inter Variable". src/layouts/index.js preloads the upright file.
+ * The files cover basic Latin only; other characters use a fallback font.
+ */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("~@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("~@fontsource-variable/inter/files/inter-latin-wght-italic.woff2") format("woff2");
+}

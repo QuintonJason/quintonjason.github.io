@@ -11,6 +11,9 @@ import socialImage from '../images/Quinton-Jason.jpg'
 import GithubIcon from '../images/Github'
 import LinkedInIcon from '../images/LinkedIn'
 
+import interFont from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'
+
+import '../css/fonts.css'
 import '../css/prismjs.css'
 import '../css/styles.css'
 import './index.css'
@@ -236,6 +239,13 @@ class TemplateWrapper extends Component {
             content="Portrait of Quinton Jason"
           />
           {pageUrl && <link rel="canonical" href={pageUrl} />}
+          <link
+            rel="preload"
+            href={interFont}
+            as="font"
+            type="font/woff2"
+            crossOrigin="anonymous"
+          />
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link
             rel="preconnect"
@@ -243,7 +253,7 @@ class TemplateWrapper extends Component {
             crossOrigin="anonymous"
           />
           <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:ital,wght@0,400;1,400&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
             rel="stylesheet"
           />
           <link rel="apple-touch-icon" sizes="180x180" href={faviconApple} />
