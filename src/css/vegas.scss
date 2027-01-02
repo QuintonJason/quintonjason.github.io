@@ -1,0 +1,361 @@
+// The Live Vegas page. vegasSky.js works out the --vegas-* values, and
+// vegas.js sets them on the artwork.
+
+.vegas-scene {
+  aspect-ratio: 960 / 700;
+  background: #252426;
+  border-radius: 8px;
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+
+  svg,
+  img {
+    display: block;
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    position: absolute;
+    width: 100%;
+  }
+}
+
+/* ---------- Sky ---------- */
+
+#vegas-sky-day,
+#vegas-city-day {
+  opacity: var(--vegas-day, 1);
+}
+
+#vegas-city-night {
+  opacity: var(--vegas-night-city, 0);
+}
+
+#vegas-dusk {
+  opacity: var(--vegas-dusk, 0);
+}
+
+#vegas-stars {
+  opacity: var(--vegas-stars, 0);
+}
+
+#vegas-moon-phase {
+  opacity: var(--vegas-moon, 0);
+}
+
+#vegas-moon-dark {
+  fill: #16264a;
+  opacity: 0.35;
+}
+
+#vegas-sun {
+  opacity: var(--vegas-sun, 1);
+  translate: var(--vegas-sun-x, 480px) var(--vegas-sun-y, 105px);
+}
+
+#vegas-veil {
+  fill: var(--vegas-veil-color, transparent);
+  opacity: var(--vegas-veil, 0);
+}
+
+#vegas-clouds {
+  fill: var(--vegas-cloud-color, #fff);
+  opacity: 0.92;
+}
+
+#vegas-wheel {
+  animation: vegas-turn 90s linear infinite;
+  fill: var(--vegas-wheel-color, #5f5d60);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.vegas-cloud {
+  // Where each cloud starts. The artwork sets it per cloud.
+  --at: 0;
+
+  animation: vegas-drift var(--vegas-drift, 90s) linear infinite;
+  animation-delay: calc(var(--vegas-drift, 90s) * var(--at) * -1);
+  animation-direction: var(--vegas-drift-direction, normal);
+}
+
+/* ---------- Lights ---------- */
+
+#vegas-beam {
+  opacity: var(--vegas-night, 0);
+}
+
+// A soft glow, in place of the two large images in the original.
+#vegas-bulbs-yellow,
+#vegas-tropicana-sign {
+  paint-order: stroke;
+  stroke: rgba(254, 218, 3, 0.28);
+  stroke-width: 8px;
+}
+
+#vegas-tropicana-sign {
+  stroke: rgba(247, 144, 30, 0.22);
+}
+
+#vegas-bulbs-yellow,
+#vegas-bulbs-orange {
+  animation: vegas-twinkle 2s ease-in-out infinite alternate;
+}
+
+#vegas-bulbs-orange {
+  animation-direction: alternate-reverse;
+}
+
+/* ---------- Weather ---------- */
+
+#vegas-rain,
+#vegas-snow,
+#vegas-bolt,
+#vegas-flash {
+  display: none;
+}
+
+#vegas-rain {
+  animation: vegas-rain 0.9s linear infinite;
+  fill: none;
+  stroke: rgba(214, 228, 245, 0.7);
+  stroke-linecap: round;
+  stroke-width: 2px;
+}
+
+#vegas-snow {
+  animation: vegas-snow 9s linear infinite;
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-width: 6px;
+}
+
+#vegas-bolt {
+  animation: vegas-bolt 7s linear infinite;
+  fill: #ffe76a;
+}
+
+#vegas-flash {
+  animation: vegas-flash 7s linear infinite;
+  opacity: 0;
+}
+
+[data-weather='rain'] #vegas-rain,
+[data-weather='storm'] #vegas-rain,
+[data-weather='storm'] #vegas-bolt,
+[data-weather='storm'] #vegas-flash,
+[data-weather='snow'] #vegas-snow {
+  display: inline;
+}
+
+.vegas-scene::after {
+  background: linear-gradient(
+    rgba(205, 211, 218, 0.35),
+    rgba(205, 211, 218, 0.8)
+  );
+  content: '';
+  inset: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.vegas-scene[data-weather='fog']::after {
+  opacity: 0.75;
+}
+
+// Paused, not removed, so the clouds keep their places.
+[data-motion='off'] {
+  #vegas-wheel,
+  .vegas-cloud,
+  #vegas-rain,
+  #vegas-snow {
+    animation-play-state: paused;
+  }
+
+  #vegas-bulbs-yellow,
+  #vegas-bulbs-orange,
+  #vegas-bolt,
+  #vegas-flash {
+    animation: none;
+  }
+}
+
+@keyframes vegas-turn {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes vegas-drift {
+  from {
+    translate: -380px;
+  }
+
+  to {
+    translate: 970px;
+  }
+}
+
+@keyframes vegas-twinkle {
+  from,
+  30% {
+    opacity: 1;
+  }
+
+  70%,
+  to {
+    opacity: 0.35;
+  }
+}
+
+// The drops repeat every 700 units, 120 to the left, so the loop has no seam.
+@keyframes vegas-rain {
+  to {
+    translate: -120px 700px;
+  }
+}
+
+@keyframes vegas-snow {
+  to {
+    translate: -60px 700px;
+  }
+}
+
+// One flash every seven seconds, well under the three a second that can
+// trigger seizures.
+@keyframes vegas-bolt {
+  0%,
+  88%,
+  97%,
+  to {
+    opacity: 0;
+  }
+
+  90%,
+  94% {
+    opacity: 1;
+  }
+}
+
+@keyframes vegas-flash {
+  0%,
+  88%,
+  97%,
+  to {
+    opacity: 0;
+  }
+
+  90% {
+    opacity: 0.4;
+  }
+}
+
+/* ---------- Details and controls ---------- */
+
+.vegas-bar {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--qj-space-4);
+  justify-content: space-between;
+  margin-top: var(--qj-space-5);
+
+  p {
+    color: var(--qj-color-heading);
+    font-weight: var(--qj-font-weight-bold);
+    margin: 0;
+  }
+}
+
+.vegas-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--qj-space-3);
+}
+
+.vegas-facts {
+  border-bottom: 1px solid var(--qj-border);
+  border-top: 1px solid var(--qj-border);
+  display: grid;
+  gap: var(--qj-space-5);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin: var(--qj-space-6) 0;
+  padding: var(--qj-space-5) 0;
+
+  dt {
+    color: var(--qj-color-muted);
+    font-size: 0.875rem;
+  }
+
+  dd {
+    color: var(--qj-color-heading);
+    font-variant-numeric: tabular-nums;
+    font-weight: var(--qj-font-weight-bold);
+    margin: var(--qj-space-1) 0 0;
+  }
+}
+
+.vegas-controls {
+  align-items: end;
+  border: 0;
+  display: grid;
+  gap: var(--qj-space-5);
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+
+  legend {
+    color: var(--qj-color-heading);
+    font-family: Montserrat, sans-serif;
+    font-size: 1.25rem;
+    font-weight: var(--qj-font-weight-bold);
+    margin-bottom: var(--qj-space-4);
+    padding: 0;
+  }
+}
+
+.vegas-control {
+  display: grid;
+  gap: var(--qj-space-2);
+
+  label {
+    color: var(--qj-color-text);
+    font-weight: var(--qj-font-weight-bold);
+  }
+
+  select {
+    background: var(--qj-color-surface-raised);
+    border: 1px solid var(--qj-color-muted);
+    border-radius: 6px;
+    color: var(--qj-color-text);
+    font: inherit;
+    min-height: 44px;
+    padding: 0 var(--qj-space-3);
+    width: 100%;
+  }
+
+  input {
+    accent-color: var(--qj-color-brand-fill);
+    height: 44px;
+    margin: 0;
+    width: 100%;
+  }
+
+  select:focus-visible,
+  input:focus-visible {
+    outline: 3px solid var(--qj-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+.vegas-note {
+  color: var(--qj-color-muted);
+  margin: var(--qj-space-7) 0 0;
+  max-width: 65ch;
+}
+
+.vegas-note + .vegas-note {
+  margin-top: var(--qj-space-3);
+}
