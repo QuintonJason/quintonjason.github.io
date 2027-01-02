@@ -916,8 +916,29 @@ footer {
 .experiment-card {
   display: grid;
   gap: var(--qj-space-3-5);
-  grid-template-rows: auto auto 1fr auto;
+  grid-template-rows: auto auto auto 1fr auto;
   padding: var(--qj-space-5);
+  position: relative;
+}
+
+/* Runs to the card's edges. The radius is the card's, less its border. */
+.experiment-card img {
+  aspect-ratio: 8/5;
+  border-bottom: 1px solid var(--qj-border);
+  border-radius: 5px 5px 0 0;
+  display: block;
+  height: auto;
+  margin: calc(var(--qj-space-5) * -1) calc(var(--qj-space-5) * -1) var(--qj-space-1);
+  max-width: none;
+  object-fit: cover;
+  width: calc(100% + var(--qj-space-5) * 2);
+}
+
+/* Makes the whole card, thumbnail included, open the demo. */
+.experiment-card a::after {
+  content: "";
+  inset: 0;
+  position: absolute;
 }
 
 .experiment-card span {

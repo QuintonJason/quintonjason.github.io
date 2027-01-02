@@ -8,6 +8,9 @@ const featuredExperiments = [
     description:
       'A focused demo explaining how SVG transform origins behave and how transform-box fixes browser behavior that feels broken.',
     url: 'https://codepen.io/quintonjason/pen/GwqOGQ',
+    image: '/images/about/transform-box.webp',
+    alt:
+      'Two copies of a logo side by side. With a pixel transform-origin its round mark stays in place; with a percentage it swings out of its box.',
   },
   {
     title: 'Animated Playing Card',
@@ -15,6 +18,9 @@ const featuredExperiments = [
     description:
       'An interactive motion study using SVG and CSS animation to turn a small visual detail into a polished interface moment. Hover the card to trigger the animation.',
     url: 'https://codepen.io/quintonjason/pen/wJZXpE',
+    image: '/images/about/playing-card.webp',
+    alt:
+      'A red van driving across the two of diamonds playing card.',
   },
   {
     title: 'Hack Night Logo',
@@ -23,6 +29,9 @@ const featuredExperiments = [
       'A logo animation demo exploring transforms, timing, and expressive SVG motion for an event identity. Use the dropdown to switch logo states. The real version used the WeatherBug API to respond to local weather.',
     url:
       'https://codepen.io/quintonjason/pen/GrVqJJ/5b71f773f045cd2029fda20dba88a595',
+    image: '/images/about/hack-night-logo.webp',
+    alt:
+      'The BR hack.night logo in its storm state, with rain and lightning falling from a dark cloud and a crescent moon.',
   },
   {
     title: 'CSS Animated Cuddly Bear',
@@ -30,6 +39,9 @@ const featuredExperiments = [
     description:
       'My first SVG animation, later used in an SVG teaching session to make shape animation feel tangible.',
     url: 'https://codepen.io/quintonjason/pen/mybarZ',
+    image: '/images/about/cuddly-bear.webp',
+    alt:
+      'A brown cartoon bear with a tilted pink bow tie.',
   },
   {
     title: 'Sunset Vegas',
@@ -37,6 +49,9 @@ const featuredExperiments = [
     description:
       'A slide-deck demo from an SVG talk showing how expressive vector illustration and motion can support teaching. Click the Vegas sign to play the animation.',
     url: 'https://quintonjason.com/svg-talk-v2/#/52',
+    image: '/images/about/sunset-vegas.webp',
+    alt:
+      'An illustrated Las Vegas skyline behind the Welcome to Fabulous Las Vegas sign.',
   },
 ]
 
@@ -105,6 +120,13 @@ const About = () => (
         <div className="experiment-grid">
           {featuredExperiments.map(item => (
             <article className="experiment-card" key={item.title}>
+              <img
+                src={item.image}
+                alt={item.alt}
+                width="960"
+                height="600"
+                loading="lazy"
+              />
               <span>{item.meta}</span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
