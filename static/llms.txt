@@ -23,12 +23,13 @@
 - [Pine MCP](https://quintonjason.com/work/pine-mcp/): Supplies AI assistants with current Pine component contracts, accessibility rules, semantic tokens and layout guidance
 - [Dark Mode for Kajabi Admin](https://quintonjason.com/work/kajabi-admin-dark-mode/): A theming architecture project across Rails views, React applications, Pine components and legacy surfaces
 - [Quebert Design System](https://quintonjason.com/work/quebert-design-system/): An independent, token-only CSS package shared by three applications
+- [Transcript Grading](https://quintonjason.com/work/transcript-grading/): A grading app that looks at how students work with AI and keeps the teacher in charge of the grade
 - [All work](https://quintonjason.com/work/)
 
 ## Projects
 
 - [Learn.QuintonJason.com](https://learn.quintonjason.com/): An online learning platform for HTML, CSS, JavaScript, accessibility, responsive design and UX foundations
-- [Transcript Grading](https://github.com/QuintonJason/transcript-grading): A Next.js and TypeScript app that grades students' AI-assisted programming projects on how well they collaborate with AI
+- [Transcript Grading source code](https://github.com/QuintonJason/transcript-grading): A Next.js and TypeScript app that grades students' AI-assisted programming projects on how well they collaborate with AI
 - [Quebert source code](https://github.com/QuintonJason/quebert-design-system)
 
 ## Writing
