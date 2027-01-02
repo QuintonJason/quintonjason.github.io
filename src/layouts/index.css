@@ -20,7 +20,6 @@
   position: fixed;
   top: var(--qj-space-4);
   transform: translateY(-150%);
-  transition: transform 0.2s ease;
   z-index: 1000;
 }
 
@@ -115,6 +114,14 @@
     --qj-letter-spacing-wide: var(--qds-letter-spacing-wide);
     --qj-letter-spacing-wider: var(--qds-letter-spacing-wider);
     --qj-letter-spacing-widest: var(--qds-letter-spacing-widest);
+    /* Quebert cuts these to 1ms when someone prefers reduced motion. */
+    --qj-duration-instant: var(--qds-duration-instant);
+    --qj-duration-fast: var(--qds-duration-fast);
+    --qj-duration-base: var(--qds-duration-base);
+    --qj-easing-standard: var(--qds-easing-standard);
+    --qj-easing-enter: var(--qds-easing-enter);
+    --qj-easing-exit: var(--qds-easing-exit);
+    --qj-easing-emphasized: var(--qds-easing-emphasized);
     /* Code blocks look the same in both themes. */
     --qj-code-text: #f8f8f2;
     --qj-code-surface: #222222;
@@ -155,45 +162,49 @@
 
 @layer enhancements;
 
+/* Page changes. src/utils/pageTransitions.js starts them for links within the
+   site; this rule covers full page loads. */
 @view-transition {
   navigation: auto;
 }
 
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 0.34s;
-  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+/* Keeps dark mode dark while both pages are see-through. */
+::view-transition {
+  background: var(--qj-color-bg);
+}
+
+/* By default the browser animates width and height here. */
+::view-transition-group(*) {
+  animation: none;
 }
 
 ::view-transition-old(root) {
-  animation-name: qj-page-exit;
+  animation: qj-exit var(--qj-duration-fast) var(--qj-easing-exit) both;
 }
 
 ::view-transition-new(root) {
-  animation-name: qj-page-enter;
+  animation: qj-enter var(--qj-duration-base) var(--qj-easing-enter) both;
 }
 
-@keyframes qj-page-enter {
+/* The header is the same on every page, so it stays still. */
+::view-transition-old(qj-header) {
+  display: none;
+}
+
+::view-transition-new(qj-header) {
+  animation: none;
+}
+
+@keyframes qj-enter {
   from {
     opacity: 0;
-    transform: translateY(14px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
+    transform: translateY(8px);
   }
 }
 
-@keyframes qj-page-exit {
-  from {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
+@keyframes qj-exit {
   to {
     opacity: 0;
-    transform: translateY(-8px);
   }
 }
 
@@ -260,12 +271,6 @@
   }
 }
 
-html,
-body,
-.hey {
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
 body,
 .hey {
   background: var(--qj-color-bg);
@@ -294,21 +299,8 @@ body,
   align-items: center;
 }
 
-.header-logo {
-  view-transition-name: qj-logo;
-}
-
-.home-hero__title,
-.page-hero h1,
-.archive-intro h1,
-.writing-hero h1,
-.blog_single > h1 {
-  view-transition-name: qj-page-title;
-}
-
-.header-logo .logo-accent,
-.header-logo .logo-mark {
-  transition: fill 0.2s ease;
+.layout-shell > header {
+  view-transition-name: qj-header;
 }
 
 .header-logo .logo-accent {
@@ -346,7 +338,7 @@ body,
   left: 3px;
   position: absolute;
   top: 3px;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: transform var(--qj-duration-base) var(--qj-easing-emphasized);
   width: 22px;
 }
 
@@ -364,7 +356,6 @@ body,
   line-height: 22px;
   position: relative;
   text-align: center;
-  transition: color 0.2s ease;
   width: 22px;
   z-index: 1;
 }
@@ -676,12 +667,9 @@ body,
   color: var(--qj-color-surface-dark);
 }
 
+/* Everything else uses durations that Quebert shortens. This follows the
+   scroll position instead, so it has to be turned off. */
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    animation: none;
-  }
-
   .work-card,
   .writing-card,
   .proof-card,
@@ -694,17 +682,6 @@ body,
   .writing-row {
     animation: none;
     transform: none;
-  }
-
-  html,
-  body,
-  .hey,
-  .header-logo .logo-accent,
-  .header-logo .logo-mark,
-  .theme-toggle,
-  .theme-toggle::before,
-  .theme-toggle__icon {
-    transition: none;
   }
 }
 
