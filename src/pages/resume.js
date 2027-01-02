@@ -136,7 +136,7 @@ const projects = [
     name: 'Transcript Grading',
     year: 'Jan 2026 - Present',
     description:
-      "Next.js 14 and TypeScript app on Node.js, built with Radix UI primitives, Tailwind and SQLite (Drizzle ORM), for an LSU frontend course; grades students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports.",
+      "Next.js 16 and TypeScript app on Node.js, built with Radix UI primitives, Tailwind and SQLite (Drizzle ORM), for an LSU frontend course; grades students' AI-assisted programming projects on how well they collaborate with AI, from chat exports to code diffs, rubric scoring and PDF reports. Directed the product, UX decisions and code review; Claude Code wrote most of the code.",
     url: 'https://github.com/QuintonJason/transcript-grading',
   },
   {
