@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'gatsby'
 import PageMeta from '../components/PageMeta'
 
 const featuredExperiments = [
@@ -44,11 +45,11 @@ const featuredExperiments = [
       'A brown cartoon bear with a tilted pink bow tie.',
   },
   {
-    title: 'Sunset Vegas',
+    title: 'Live Vegas',
     meta: 'SVG Talk Demo',
     description:
-      'A slide-deck demo from an SVG talk showing how expressive vector illustration and motion can support teaching. Click the Vegas sign to play the animation.',
-    url: 'https://quintonjason.com/svg-talk-v2/#/52',
+      'An illustrated skyline that follows the real time, weather and moon phase in Las Vegas. It began as a demo in my SVG talk.',
+    url: '/vegas/',
     image: '/images/about/sunset-vegas.webp',
     alt:
       'An illustrated Las Vegas skyline behind the Welcome to Fabulous Las Vegas sign.',
@@ -130,9 +131,13 @@ const About = () => (
               <span>{item.meta}</span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
-              <a href={item.url} target="_blank" rel="noopener noreferrer">
-                View demo
-              </a>
+              {item.url.startsWith('/') ? (
+                <Link to={item.url}>View demo</Link>
+              ) : (
+                <a href={item.url} target="_blank" rel="noopener noreferrer">
+                  View demo
+                </a>
+              )}
             </article>
           ))}
         </div>
