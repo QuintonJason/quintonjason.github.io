@@ -51,6 +51,21 @@ const featuredWork = [
     ],
   },
   {
+    id: 'transcript-grading',
+    title: 'Transcript Grading',
+    description:
+      'A local app for grading how well students work with AI. It shows evidence from their conversations and code, and keeps its suggested score hidden until the teacher has graded.',
+    meta: 'Teaching with AI',
+    url: '/work/transcript-grading/',
+    tags: [
+      'Teaching',
+      'AI-Assisted Development',
+      'Product Design',
+      'UX',
+      'Accessibility',
+    ],
+  },
+  {
     id: 'learn-quintonjason',
     title: 'Learn.QuintonJason.com',
     description:
@@ -232,9 +247,11 @@ const Index = () => (
                     ? 'Read about Pine MCP'
                     : item.title === 'Quebert Design System'
                       ? 'Read Quebert case study'
-                      : item.title === 'Learn.QuintonJason.com'
-                        ? 'View learning platform'
-                        : 'View Pine case study'}
+                      : item.title === 'Transcript Grading'
+                        ? 'Read grading case study'
+                        : item.title === 'Learn.QuintonJason.com'
+                          ? 'View learning platform'
+                          : 'View Pine case study'}
                 </ActionLink>
               </div>
             </article>
