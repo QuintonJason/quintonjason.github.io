@@ -11,7 +11,7 @@ const skills = [
   {
     category: 'Frontend',
     items:
-      'React, TypeScript, JavaScript, HTML, CSS (custom properties, :has()), Next.js, Node.js, Tailwind, Radix UI, React Query, Hotwire/Turbo, REST APIs, Ruby on Rails integration, Astro',
+      'React, TypeScript, JavaScript, HTML, CSS (custom properties, :has(), View Transitions API), Next.js, Node.js, Tailwind, Radix UI, React Query, Hotwire/Turbo, REST APIs, Ruby on Rails integration, Astro',
   },
   {
     category: 'Design systems',
@@ -43,7 +43,7 @@ const experience = [
     end: 'Present',
     bullets: [
       'Built and maintain Pine, an open-source (MIT) Web Component design system in Stencil, TypeScript and CSS with React bindings, used by 40+ engineers across 12 product areas of Kajabi\'s creator-commerce SaaS platform; designed its component APIs around slots and composition, maintain its color, typography and spacing tokens, and ship semantic-versioned releases (now v5) with deprecation paths for breaking changes.',
-      "Built Pine's accessible combobox, multiselect, modal, drawer and datepicker components with semantic HTML, WAI-ARIA roles, keyboard behavior, focus management, pill checkbox and radio states styled with CSS :has(), and opening and closing transition animations for modal and non-modal dialogs; 126 production files render them directly, about 260 counting shared wrappers.",
+      "Built Pine's accessible combobox, multiselect, modal, drawer and datepicker components with semantic HTML, WAI-ARIA roles, keyboard behavior, focus management, pill checkbox and radio states styled with CSS :has(), opening and closing transition animations for modal and non-modal dialogs, and reduced-motion handling for combobox and multiselect scrolling; 126 production files render them directly, about 260 counting shared wrappers.",
       "Built Pine's responsive layout components (box and row) with XS-to-XL breakpoint props for size, offset, alignment, gap and spacing, so teams compose responsive layouts without custom CSS.",
       "Designed, built and maintain Pine's admin pattern layer between the design system and product code, from zero to an interactive lookbook of every pattern and variant: list, card, page header and form patterns (input, select, combobox, file upload) composed from Pine primitives to Product Design's visual specs; defined each pattern's data structure and component API (attributes, slots and events); every Kajabi product team builds on them.",
       "Designed the combobox's async search API: a built-in mode that fetches results, manages loading and handles out-of-order requests, plus a documented mode for teams that load their own options.",
@@ -95,7 +95,7 @@ const experience = [
     end: 'Oct 2020',
     endDate: '2020-10',
     bullets: [
-      'Delivered accessible frontend systems and component libraries in Ember and PostCSS for enterprise client engagements.',
+      'Delivered accessible frontend systems and component libraries in Ember and PostCSS for enterprise clients.',
       'Improved component adoption, documentation and delivery workflows with product managers, designers and engineers on short release cycles.',
     ],
   },
@@ -143,7 +143,7 @@ const projects = [
     name: 'Quebert Design System',
     year: 'Dec 2026 - Present',
     description:
-      'token-only CSS package (semantic colors, typography, spacing, dark mode) shared by quintonjason.com, learn.quintonjason.com and Transcript Grading.',
+      'token-only CSS package (semantic colors, typography, spacing, motion, dark mode) shared by the projects above and quintonjason.com; motion tokens drop to 1ms under reduced motion and drive its View Transitions page fades with no dropped frames.',
     url: 'https://github.com/QuintonJason/quebert-design-system',
     caseStudy: {
       href: '/work/quebert-design-system/',
